@@ -1,0 +1,583 @@
+{
+  "_info": "Diario Sunqu (blog.html y articulo.html; la portada muestra los 3 más recientes). En WordPress: Entradas y Categorías nativas; el cuerpo de cada artículo se edita en el editor de bloques.",
+  "categorias": [
+    {
+      "slug": "guia",
+      "label": "Guia"
+    },
+    {
+      "slug": "sabor",
+      "label": "Cozinha"
+    },
+    {
+      "slug": "comunidad",
+      "label": "Comunidade"
+    },
+    {
+      "slug": "historia",
+      "label": "História"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "aclimatarte-en-los-andes",
+      "cat": "guia",
+      "date": "2026-09-12",
+      "read": 6,
+      "img": "1541637593725-923467404d17",
+      "title": "Como se aclimatar nos Andes sem perder o primeiro dia",
+      "excerpt": "Como subimos aos poucos em cada journey e o que comer, beber e evitar nas primeiras 48 horas.",
+      "author": "Equipe Sunqu",
+      "role": "Travel Advisors",
+      "lead": "O soroche, o mal de altitude, não avisa. Ele pode chegar na sua primeira noite em Cusco, a 3.400 metros, e roubar o dia que você tanto esperou. Por isso, levamos isso em conta desde que criamos sua viagem, e não como um aviso em letras miúdas.",
+      "sections": [
+        {
+          "h": "Subir aos poucos",
+          "blocks": [
+            {
+              "p": "Se você voa direto de Lima para Cusco, seu corpo passa do nível do mar a 3.400 metros em pouco mais de uma hora. Por isso, a ordem dos dias importa tanto quanto os lugares."
+            },
+            {
+              "p": "Em O Peru completo, nosso journey de 14 dias, você não chega a Cusco de repente: antes passa por Arequipa (2.335 m), pelo cânion do Colca e pelo Lago Titicaca. Quando você chega a Cusco, no dia 8, seu corpo já conhece a altitude."
+            },
+            {
+              "p": "Nos journeys de 9 e 10 dias, você voa para Cusco no dia 3 e, no dia seguinte, desce ao Vale Sagrado, uns 600 metros mais abaixo. Depois de Machu Picchu, você tem um dia livre em Cusco, antes das caminhadas mais altas."
+            },
+            {
+              "quote": "Queremos que seu primeiro dia nos Andes seja seu, e não da sua dor de cabeça.",
+              "cite": "Equipe Sunqu"
+            }
+          ]
+        },
+        {
+          "h": "As primeiras 48 horas",
+          "blocks": [
+            {
+              "p": "O corpo se adapta sozinho se você lhe der tempo. Isto é o que recomendamos a cada viajante:"
+            },
+            {
+              "ul": [
+                {
+                  "b": "Caminhe devagar.",
+                  "t": "No primeiro dia, nada de caminhadas longas nem escadas com pressa."
+                },
+                {
+                  "b": "Beba água o dia todo.",
+                  "t": "A altitude desidrata mais do que parece."
+                },
+                {
+                  "b": "Coma leve.",
+                  "t": "Sopas, carboidratos e porções pequenas no jantar."
+                },
+                {
+                  "b": "Deixe o álcool para depois.",
+                  "t": "Uma taça na altitude pesa como três ao nível do mar."
+                }
+              ]
+            },
+            {
+              "p": "O chá de coca ajuda muitos viajantes, mas não substitui o descanso. Se você tiver alguma condição médica, consulte seu médico antes de viajar."
+            }
+          ]
+        },
+        {
+          "h": "Antes das caminhadas altas",
+          "blocks": [
+            {
+              "p": "A lagoa Humantay (cerca de 4.200 m) e Vinicunca, a Montanha Colorida (mais de 5.000 m), são os pontos mais altos dos nossos journeys. Por isso, eles sempre vêm depois de vários dias na altitude, nunca logo após o desembarque."
+            },
+            {
+              "img": "1559160543-5367440e945b",
+              "cap": "Vale Sagrado: 600 metros mais abaixo que Cusco."
+            },
+            {
+              "p": "A página de cada journey mostra a altitude de cada dia, para que você saiba o que esperar. Seu Travel Advisor envia dicas para a altitude junto com o seu roteiro e, durante a viagem, nós o ajustamos com você se o seu corpo pedir mais tempo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "la-picanteria-arequipena",
+      "cat": "sabor",
+      "date": "2026-08-28",
+      "read": 5,
+      "img": "1783347064224-4ff2a1b55251",
+      "title": "A picantería arequipenha, explicada por uma picantera",
+      "excerpt": "Chupe, rocoto relleno e chicha de guiñapo: a cozinha que resiste a desaparecer.",
+      "author": "Equipe Sunqu",
+      "role": "Design de experiências",
+      "lead": "Uma picantería não é um restaurante com outro nome. É uma cozinha com uma cozinheira de nome próprio, com um menu que muda conforme o dia da semana e com receitas que passam de mãe para filha.",
+      "sections": [
+        {
+          "h": "Uma cozinha com calendário",
+          "blocks": [
+            {
+              "p": "Em Arequipa, cada dia tem seu prato. A picantería segue esse calendário há gerações: o menu não se escolhe, se respeita."
+            },
+            {
+              "ul": [
+                {
+                  "b": "Chupe de camarones.",
+                  "t": "O caldo encorpado de camarão que muitos arequipenhos esperam a semana inteira."
+                },
+                {
+                  "b": "Rocoto relleno.",
+                  "t": "Pimenta recheada, picante, assada no forno e acompanhada de pastel de papa."
+                },
+                {
+                  "b": "Chicha de guiñapo.",
+                  "t": "Milho roxo germinado e fermentado, servido em copo grande."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Quem está por trás do fogão",
+          "blocks": [
+            {
+              "p": "As picanteras sustentam a tradição. Muitas ainda cozinham com lenha e no batán, a pedra de moer que dá textura às pimentas."
+            },
+            {
+              "quote": "Aqui você não vem para provar: vem para cozinhar comigo. E a receita você leva.",
+              "cite": "Picantera · Arequipa"
+            },
+            {
+              "img": "1535400875775-0269e7a919af",
+              "cap": "Pimentas, milho e paciência: a base da cozinha arequipenha."
+            }
+          ]
+        },
+        {
+          "h": "Por que a escolhemos",
+          "blocks": [
+            {
+              "p": "Arequipa não foi escolhida por ser melhor que Cusco, mas porque a picantería é um formato culinário que um restaurante de autor não oferece: uma pessoa com nome próprio que ensina e recebe você."
+            },
+            {
+              "p": "Se a sua viagem passa por Arequipa, como O Peru completo, peça ao seu Travel Advisor um almoço numa picantería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ayni-ficha-de-reciprocidad",
+      "cat": "comunidad",
+      "date": "2026-08-09",
+      "read": 5,
+      "img": "1568805778796-96b66708d6e0",
+      "title": "Ayni: o que recebe cada comunidade que recebe você",
+      "excerpt": "Nossa ficha de reciprocidade, passo a passo, e quem decide como ela é usada.",
+      "author": "Equipe Sunqu",
+      "role": "Relação com comunidades",
+      "lead": "Ayni é a reciprocidade andina: hoje eu te ajudo, amanhã você me ajuda. Nós a adotamos como regra de trabalho e a publicamos numa ficha para que qualquer viajante possa lê-la.",
+      "sections": [
+        {
+          "h": "O que é a ficha",
+          "blocks": [
+            {
+              "p": "Cada comunidade que você visita tem uma ficha de reciprocidade. Ela diz o que recebe da sua viagem, como esse acordo foi decidido e quem o administra."
+            },
+            {
+              "ul": [
+                {
+                  "b": "O que ela recebe.",
+                  "t": "O pagamento pela experiência e a contribuição ao fundo comunitário."
+                },
+                {
+                  "b": "Como foi decidido.",
+                  "t": "Em assembleia, com a comunidade, e não apenas com um intermediário."
+                },
+                {
+                  "b": "Quem administra.",
+                  "t": "Uma pessoa ou comitê escolhido pela própria comunidade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Quem conta a história",
+          "blocks": [
+            {
+              "p": "A comunidade decide como sua história é contada: quais fotos são publicadas, quais palavras são usadas e quais partes da sua vida não fazem parte da viagem."
+            },
+            {
+              "quote": "Não vendemos comunidades. Viajamos com elas.",
+              "cite": "Proteção cultural · Sunqu Journeys"
+            }
+          ]
+        },
+        {
+          "h": "Como lê-la antes de reservar",
+          "blocks": [
+            {
+              "img": "1730423284218-a8a7e9422ebf",
+              "cap": "A ficha é revisada todos os anos com cada comunidade."
+            },
+            {
+              "p": "Você encontra a ficha na página de cada journey, na seção Conecta. Se uma comunidade não tem ficha publicada, essa experiência ainda não está à venda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "que-es-un-momento-sunqu",
+      "cat": "comunidad",
+      "date": "2026-07-24",
+      "read": 4,
+      "img": "1593460915132-fcb729cc4597",
+      "title": "O que é um Momento Sunqu (e o que não é)",
+      "excerpt": "Quatro condições para que uma experiência mereça nome próprio.",
+      "author": "Equipe Sunqu",
+      "role": "Design de experiências",
+      "lead": "Uma viagem pode estar cheia de atividades e não ter um único momento de que você se lembre. Um Momento Sunqu é o contrário: poucas coisas, mas com nome próprio.",
+      "sections": [
+        {
+          "h": "As quatro condições",
+          "blocks": [
+            {
+              "p": "Para que uma experiência seja um Momento Sunqu, ela precisa cumprir as quatro, não apenas alguma:"
+            },
+            {
+              "ul": [
+                {
+                  "b": "Tem nome próprio.",
+                  "t": "Por trás há uma pessoa que você conhece pelo nome, não um fornecedor."
+                },
+                {
+                  "b": "Você faz algo.",
+                  "t": "Você cozinha, tece, planta. Não apenas observa."
+                },
+                {
+                  "b": "Só existe na viagem.",
+                  "t": "Não dá para reservar por um aplicativo nem repetir em casa."
+                },
+                {
+                  "b": "Você leva algo consigo.",
+                  "t": "Uma receita, um tecido, uma palavra, um vínculo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h": "O que não é",
+          "blocks": [
+            {
+              "p": "Uma foto num mirante não é um Momento Sunqu. Nem uma aula de culinária num hotel, nem uma visita a um mercado onde ninguém fala com você."
+            },
+            {
+              "quote": "Jantar e dormir na casa de uma família na ilha de Amantaní, no Lago Titicaca.",
+              "cite": "Um Momento Sunqu de O Peru completo"
+            }
+          ]
+        },
+        {
+          "h": "Pelo menos um por viagem",
+          "blocks": [
+            {
+              "p": "Cada journey é criado em torno de pelo menos um Momento Sunqu. O resto, o transporte, os hotéis e os horários, existe para que esse momento aconteça bem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "machu-picchu-al-principio",
+      "cat": "historia",
+      "date": "2026-07-10",
+      "read": 5,
+      "img": "1532996152552-eaffc4edfc1a",
+      "title": "Machu Picchu não é o fim da viagem",
+      "excerpt": "Por que em nossos journeys a cidadela não é o último dia, e o que vem depois também importa.",
+      "author": "Equipe Sunqu",
+      "role": "Design de experiências",
+      "lead": "Muitas viagens deixam Machu Picchu para o último dia, como o grande final. Em nossos journeys não é assim: depois da cidadela, o Peru continua surpreendendo você.",
+      "sections": [
+        {
+          "h": "O problema do grande final",
+          "blocks": [
+            {
+              "p": "Quando Machu Picchu é o encerramento, tudo o que vem antes parece espera e tudo o que vem depois, despedida. Os dias com as pessoas ficam como enchimento."
+            }
+          ]
+        },
+        {
+          "h": "Primeiro a pedra, depois as pessoas",
+          "blocks": [
+            {
+              "p": "Quando a cidadela não é o final, a viagem muda de pergunta. Já não é como chegar ao monumento, mas quem são hoje os herdeiros de quem o construiu."
+            },
+            {
+              "img": "1567597243073-2d274aabecec",
+              "cap": "Machu Picchu, a 2.430 metros: mais abaixo que Cusco."
+            },
+            {
+              "quote": "O que você vai lembrar não é só a pedra.",
+              "cite": "Equipe Sunqu"
+            }
+          ]
+        },
+        {
+          "h": "O que vem depois",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "b": "O melhor do Peru em 9 dias.",
+                  "t": "A lagoa Humantay, uma aula de culinária com um chef em Cusco e a Montanha Colorida."
+                },
+                {
+                  "b": "O essencial do Peru, com a Amazônia (10 dias).",
+                  "t": "A Montanha Colorida e duas noites na selva de Tambopata."
+                },
+                {
+                  "b": "O Peru completo (14 dias).",
+                  "t": "A Montanha Colorida e duas noites às margens do rio Tambopata."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "primeras-palabras-en-quechua",
+      "cat": "guia",
+      "date": "2026-06-26",
+      "read": 4,
+      "img": "1568805778734-f0a5a77d7272",
+      "title": "Suas primeiras palavras em quíchua antes de voar",
+      "excerpt": "Sunqu, añay, ayni e outras palavras que abrem conversas nos Andes.",
+      "author": "Equipe Sunqu",
+      "role": "Travel Advisors",
+      "lead": "Você não precisa falar quíchua para viajar pelos Andes. Mas cumprimentar na língua de quem recebe você muda a primeira conversa. Estas palavras vêm no seu kit de preparação.",
+      "sections": [
+        {
+          "h": "Para cumprimentar",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "b": "Allillanchu.",
+                  "t": "Você está bem? É o cumprimento mais comum."
+                },
+                {
+                  "b": "Allillanmi.",
+                  "t": "Estou bem. A resposta."
+                },
+                {
+                  "b": "Sulpayki.",
+                  "t": "Obrigado, no quíchua de Cusco."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h": "As palavras da marca",
+          "blocks": [
+            {
+              "ul": [
+                {
+                  "b": "Sunqu.",
+                  "t": "Coração. É daí que vem o nosso nome."
+                },
+                {
+                  "b": "Ayni.",
+                  "t": "Reciprocidade: hoje por você, amanhã por mim."
+                },
+                {
+                  "b": "Añay.",
+                  "t": "Obrigado, em várias regiões dos Andes."
+                }
+              ]
+            },
+            {
+              "quote": "Tupananchiskama: até nos encontrarmos de novo.",
+              "cite": "A despedida que nossos guias locais mais repetem"
+            }
+          ]
+        },
+        {
+          "h": "Como praticá-las",
+          "blocks": [
+            {
+              "p": "Seu Travel Advisor envia áudios com a pronúncia antes da viagem. E, no primeiro dia, seus guias locais corrigem você com muito mais paciência do que você imagina."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "del-mercado-a-la-montana",
+      "cat": "sabor",
+      "date": "2026-06-12",
+      "read": 6,
+      "img": "1632913582499-381c7c798787",
+      "title": "Do mercado à montanha: o Peru se entende comendo",
+      "excerpt": "Dos doze petiscos de Lima à aula de culinária em Cusco: é assim que se come o Peru em nossos journeys.",
+      "author": "Equipe Sunqu",
+      "role": "Design de experiências",
+      "lead": "No Peru, a comida é a forma mais rápida de entender um lugar. Por isso nossos journeys começam à mesa: no primeiro dia, em Lima, você já está provando o país petisco a petisco.",
+      "sections": [
+        {
+          "h": "Lima, de petisco em petisco",
+          "blocks": [
+            {
+              "p": "No dia 1, à tarde, você caminha pelo centro histórico e seus mercados provando doze petiscos peruanos. No final, um pisco sour, se você quiser. É a sua primeira conversa com o Peru, e é de boca cheia."
+            }
+          ]
+        },
+        {
+          "h": "Do mar ao deserto",
+          "blocks": [
+            {
+              "p": "No dia seguinte, depois de ver lobos-marinhos e pinguins nas ilhas Ballestas, você almoça num vinhedo de pisco em Ica. Ali você entende que o pisco não é só uma bebida: é parte da história da costa."
+            },
+            {
+              "img": "1473455811944-fdd1b0f282f3",
+              "cap": "O que chega ao prato começou muitos quilômetros e metros mais acima."
+            }
+          ]
+        },
+        {
+          "h": "A cozinha de Cusco",
+          "blocks": [
+            {
+              "p": "Em O melhor do Peru em 9 dias, no dia 8 você percorre um mercado de Cusco com um chef: escolhe os ingredientes, pergunta de onde vêm e depois cozinha com ele um prato tradicional."
+            },
+            {
+              "quote": "Saber de onde vem o que está no seu prato também faz parte da viagem.",
+              "cite": "Equipe Sunqu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "el-telar-de-chinchero",
+      "cat": "historia",
+      "date": "2026-05-29",
+      "read": 5,
+      "img": "1646282994817-1f1949198d2a",
+      "title": "O tear de cintura de Chinchero, fio por fio",
+      "excerpt": "Tingimento natural, os desenhos e o tempo que leva um tecido feito à mão.",
+      "author": "Equipe Sunqu",
+      "role": "Relação com comunidades",
+      "lead": "Um tecido de Chinchero não se compra: se entende. Por trás de cada peça há semanas de trabalho, tintas que saem de plantas e insetos, e desenhos que contam de onde vem quem o teceu.",
+      "sections": [
+        {
+          "h": "Do velo ao fio",
+          "blocks": [
+            {
+              "p": "A lã de ovelha ou alpaca é lavada, fiada à mão com a pushka e tingida. Tudo antes de começar a tecelagem."
+            },
+            {
+              "ul": [
+                {
+                  "b": "Vermelho.",
+                  "t": "Da cochonilha, um inseto que vive nos cactos."
+                },
+                {
+                  "b": "Amarelo.",
+                  "t": "De flores e folhas de plantas andinas."
+                },
+                {
+                  "b": "Azul.",
+                  "t": "Do anil, a cor que mais demora para fixar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h": "O tear de cintura",
+          "blocks": [
+            {
+              "p": "Uma ponta do tear é amarrada a um poste e a outra à cintura da tecelã, que controla a tensão com o próprio corpo. Por isso cada tecido é único."
+            },
+            {
+              "img": "1568805778796-96b66708d6e0",
+              "cap": "A tensão do fio depende do corpo de quem tece."
+            }
+          ]
+        },
+        {
+          "h": "O que você leva",
+          "blocks": [
+            {
+              "p": "Em nossos journeys, no dia do Vale Sagrado você passa por Chinchero, o povoado das tecelãs. Se comprar um tecido, pergunte quem o teceu: vão contar com orgulho."
+            },
+            {
+              "quote": "Sei exatamente de quem comprei.",
+              "cite": "O que mais nos dizem na volta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cuando-viajar-al-peru",
+      "cat": "guia",
+      "date": "2026-05-15",
+      "read": 5,
+      "img": "1590835192370-3941b97e93fd",
+      "title": "Quando viajar para o Peru: estações sem mitos",
+      "excerpt": "Estação seca, chuvas e meses de transição, destino por destino.",
+      "author": "Equipe Sunqu",
+      "role": "Travel Advisors",
+      "lead": "Não existe mês ruim para viajar ao Peru, mas existem meses melhores para cada viagem. A costa e os Andes têm estações quase opostas, e isso muda qual journey combina com você.",
+      "sections": [
+        {
+          "h": "Os Andes",
+          "blocks": [
+            {
+              "p": "De maio a setembro é a estação seca: céu limpo, dias amenos e noites frias. De dezembro a março chove, e em fevereiro a Trilha Inca fecha para manutenção."
+            },
+            {
+              "ul": [
+                {
+                  "b": "Ideal.",
+                  "t": "De maio a setembro."
+                },
+                {
+                  "b": "Boa.",
+                  "t": "Abril, outubro e novembro, com menos viajantes."
+                },
+                {
+                  "b": "Chuvas.",
+                  "t": "De dezembro a março."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Arequipa e a costa",
+          "blocks": [
+            {
+              "p": "Arequipa tem sol quase o ano inteiro. Em Lima, de maio a novembro o céu amanhece cinzento e fresco; de dezembro a abril é verão."
+            },
+            {
+              "img": "1541637593725-923467404d17",
+              "cap": "Estação seca nos Andes: o melhor momento para caminhar."
+            }
+          ]
+        },
+        {
+          "h": "Como escolher",
+          "blocks": [
+            {
+              "p": "Cada página de journey tem seu calendário com os meses ideais. Se as suas datas não coincidirem, seu Travel Advisor ajusta a ordem da viagem para aproveitar o clima."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

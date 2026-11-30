@@ -1,0 +1,401 @@
+{
+  "_info": "Colecciones de la portada (index.html). Los journeys, anfitriones y artículos del Diario salen de sus propios archivos. En WordPress: Sunqu › Inicio.",
+  "heroSlides": [
+    {
+      "img": "1590835192370-3941b97e93fd",
+      "caption": "Machu Picchu · uma cidadela do século XV"
+    },
+    {
+      "img": "1620417396507-9a57523d16a6",
+      "caption": "Lago Titicaca · ilhas flutuantes feitas de totora"
+    },
+    {
+      "img": "1535399831218-d5bd36d1a6b3",
+      "caption": "Lima · o ceviche, patrimônio da UNESCO"
+    },
+    {
+      "img": "1779231913794-ff973fe40adf",
+      "caption": "O condor-andino · até três metros de envergadura"
+    }
+  ],
+  "principios": [
+    {
+      "bg": "#1c1c1c",
+      "fg": "#e9eef1",
+      "n": "01",
+      "layer": "Escolhemos",
+      "title": "Poucas coisas, bem escolhidas",
+      "q": "Não enchemos seu dia de visitas. Escolhemos o que realmente vale o seu tempo.",
+      "icon": "/assets/diamond-orange.png",
+      "photo": "1567597243073-2d274aabecec"
+    },
+    {
+      "bg": "#83b300",
+      "fg": "#1c1c1c",
+      "n": "02",
+      "layer": "Contamos",
+      "title": "Contamos a história para você",
+      "q": "Por trás de cada pedra, cada prato e cada tecido há uma história. Nós a contamos para você.",
+      "icon": "/assets/diamond-yellow.png",
+      "photo": "1640525040855-52d40e5f6372"
+    },
+    {
+      "bg": "#f4a700",
+      "fg": "#1c1c1c",
+      "n": "03",
+      "layer": "Conectamos",
+      "title": "Apresentamos você às pessoas do lugar",
+      "q": "Por trás de cada experiência há uma pessoa com nome próprio.",
+      "icon": "/assets/diamond-teal.png",
+      "photo": "1566793772361-1d5d9cefbd12"
+    },
+    {
+      "bg": "#df5f0c",
+      "fg": "#1c1c1c",
+      "n": "04",
+      "layer": "Você participa",
+      "title": "Você participa, não só observa",
+      "q": "Você prova, pergunta, participa. Vive tudo com as próprias mãos, não pela janela do ônibus.",
+      "icon": "/assets/diamond-lime.png",
+      "photo": "1578314874366-1975eac6e32a"
+    },
+    {
+      "bg": "#736d47",
+      "fg": "#ffffff",
+      "n": "05",
+      "layer": "Sob medida",
+      "title": "Montamos para você",
+      "q": "Seu ritmo, seus gostos e suas datas. Cada viagem se ajusta a você.",
+      "icon": "/assets/diamond-olive.png",
+      "photo": "1499591934245-40b55745b905"
+    },
+    {
+      "bg": "#48725E",
+      "fg": "#e9eef1",
+      "n": "06",
+      "layer": "Acompanhamos você",
+      "title": "Antes, durante e depois",
+      "q": "Estamos com você desde que você sonha com a viagem até voltar para casa.",
+      "icon": "/assets/diamond-teal.png",
+      "photo": "1666067722589-97df1969b51a"
+    }
+  ],
+  "formas": [
+    {
+      "title": "Sunqu Journeys",
+      "sub": "Viagens de 9 a 14 dias pela costa, pelos Andes e pela selva",
+      "img": "1645740718142-4611e21c6dee",
+      "href": "descubre.html",
+      "cta": "Ver os journeys"
+    },
+    {
+      "title": "Sunqu Private",
+      "sub": "Sua viagem, criada sob medida para você",
+      "img": "1526697675318-89790adec369",
+      "href": "#contacto",
+      "cta": "Criar minha viagem"
+    },
+    {
+      "title": "Sunqu Collective",
+      "sub": "As tecelãs, cozinheiras, guias e famílias que recebem você",
+      "img": "1730424508745-29ea708ae698",
+      "href": "#conecta",
+      "cta": "Conhecer os guias locais"
+    },
+    {
+      "title": "Sunqu Marketplace",
+      "sub": "Lembranças com nome e sobrenome",
+      "img": "1780762983589-fe57c675c0f7",
+      "href": "recuerda.html#tienda",
+      "cta": "Ir à loja"
+    }
+  ],
+  "condiciones": [
+    {
+      "n": "01",
+      "title": "Tem nome próprio",
+      "body": "Você conhece a pessoa e a história dela. Nunca é um show para turistas.",
+      "icon": "/assets/diamond-orange.png"
+    },
+    {
+      "n": "02",
+      "title": "Você faz algo",
+      "body": "Você cozinha, tece, planta. Participa, não só observa.",
+      "icon": "/assets/diamond-yellow.png"
+    },
+    {
+      "n": "03",
+      "title": "Não é vendido separadamente",
+      "body": "Não está em nenhum site de reservas. Você só vive isso dentro da sua viagem.",
+      "icon": "/assets/diamond-lime.png"
+    },
+    {
+      "n": "04",
+      "title": "Você leva algo",
+      "body": "Uma receita, uma técnica, uma palavra em quíchua. E uma amizade.",
+      "icon": "/assets/diamond-olive.png"
+    }
+  ],
+  "altitud": {
+    "dias": [
+      {
+        "d": "D1",
+        "place": "Lima",
+        "short": "Lima",
+        "m": 154,
+        "status": "Nível do mar",
+        "body": "Você chega a Lima e começa pela culinária: doze petiscos peruanos no centro histórico."
+      },
+      {
+        "d": "D2",
+        "place": "Paracas e Huacachina",
+        "short": "Ica",
+        "m": 406,
+        "status": "Deserto",
+        "body": "Ilhas Ballestas pela manhã, um vinhedo de pisco ao meio-dia e as dunas de Huacachina ao entardecer."
+      },
+      {
+        "d": "D3",
+        "place": "Arequipa",
+        "short": "Arequipa",
+        "m": 2335,
+        "status": "Primeiro degrau",
+        "body": "Você voa para a Cidade Branca. A 2.335 m, seu corpo começa a conhecer a altitude, sem esforço."
+      },
+      {
+        "d": "D4",
+        "place": "Cânion do Colca",
+        "short": "Colca",
+        "m": 3635,
+        "status": "Você sobe aos poucos",
+        "body": "Você cruza os Andes até o Colca e termina o dia em águas termais."
+      },
+      {
+        "d": "D5",
+        "place": "Colca e Puno",
+        "short": "Puno",
+        "m": 3827,
+        "status": "Já lá no alto",
+        "body": "Você vê o condor-andino voar e segue para Puno, às margens do Titicaca."
+      },
+      {
+        "d": "D6",
+        "place": "Lago Titicaca",
+        "short": "Amantaní",
+        "m": 3850,
+        "status": "Noite no lago",
+        "body": "Ilhas dos Uros e Amantaní, onde você janta e dorme na casa de uma família."
+      },
+      {
+        "d": "D7",
+        "place": "Taquile",
+        "short": "Taquile",
+        "m": 3810,
+        "status": "Aclimatado",
+        "body": "A ilha de Taquile e, à noite, ônibus para Cusco."
+      },
+      {
+        "d": "D8",
+        "place": "Cusco",
+        "short": "Cusco",
+        "m": 3400,
+        "status": "Você chega aclimatado",
+        "body": "Você chega a Cusco quando seu corpo já conhece a altitude. Passeio privativo pela capital inca."
+      },
+      {
+        "d": "D9",
+        "place": "Vale Sagrado",
+        "short": "Vale",
+        "m": 2800,
+        "status": "Você desce ao vale",
+        "body": "Maras, Moray, Chinchero e Ollantaytambo. À tarde, trem para Aguas Calientes."
+      },
+      {
+        "d": "D10",
+        "place": "Machu Picchu",
+        "short": "M. Picchu",
+        "m": 2430,
+        "status": "Mais baixo que Cusco",
+        "body": "Machu Picchu com guia privativo e retorno a Cusco."
+      },
+      {
+        "d": "D11",
+        "place": "Vinicunca",
+        "short": "Vinicunca",
+        "m": 5036,
+        "status": "O ponto mais alto",
+        "body": "Caminhada até a Montanha Colorida, a mais de 5.000 m. À noite, ônibus para Puerto Maldonado."
+      },
+      {
+        "d": "D12",
+        "place": "Rio Tambopata",
+        "short": "Selva",
+        "m": 200,
+        "status": "Selva",
+        "body": "Você navega pelo rio Tambopata até o lodge e sai à noite em busca de macacos e jacarés."
+      },
+      {
+        "d": "D13",
+        "place": "Tambopata",
+        "short": "Selva",
+        "m": 200,
+        "status": "Selva",
+        "body": "Ao amanhecer, papagaios e araras no barreiro de argila Chuncho."
+      },
+      {
+        "d": "D14",
+        "place": "Puerto Maldonado",
+        "short": "Partida",
+        "m": 183,
+        "status": "Despedida",
+        "body": "Última manhã na selva e retorno de barco para o seu voo."
+      }
+    ],
+    "habitual": [
+      154,
+      3400,
+      3400
+    ]
+  },
+  "ruta": [
+    {
+      "name": "Lima",
+      "alt": "0 m",
+      "lon": -77.03,
+      "lat": -12.05
+    },
+    {
+      "name": "Vale Sagrado",
+      "alt": "2.800 m",
+      "lon": -72.12,
+      "lat": -13.3
+    },
+    {
+      "name": "Moray",
+      "alt": "3.500 m",
+      "lon": -72.195,
+      "lat": -13.33
+    },
+    {
+      "name": "Machu Picchu",
+      "alt": "2.430 m",
+      "lon": -72.545,
+      "lat": -13.163
+    },
+    {
+      "name": "Cusco",
+      "alt": "3.400 m",
+      "lon": -71.97,
+      "lat": -13.53
+    },
+    {
+      "name": "Arequipa",
+      "alt": "2.335 m",
+      "lon": -71.54,
+      "lat": -16.41
+    },
+    {
+      "name": "Colca",
+      "alt": "3.600 m",
+      "lon": -71.88,
+      "lat": -15.63
+    }
+  ],
+  "fases": [
+    {
+      "bg": "#1c1c1c",
+      "fg": "#e9eef1",
+      "kicker": "Antes",
+      "title": "Tudo pronto antes de voar",
+      "body": "A história dos lugares que você vai conhecer, suas primeiras palavras em quíchua e quem vai receber você.",
+      "img": "/assets/pattern-pair.png",
+      "photo": "1516546453174-5e1098a4b4af"
+    },
+    {
+      "bg": "#83b300",
+      "fg": "#1c1c1c",
+      "kicker": "Durante",
+      "title": "Sempre acompanhado",
+      "body": "Um Travel Advisor atento a você, um plano pensado para a altitude e um roteiro que se adapta a como você se sente.",
+      "img": "/assets/pattern-flower.png",
+      "photo": "1593460915132-fcb729cc4597"
+    },
+    {
+      "bg": "#f4a700",
+      "fg": "#1c1c1c",
+      "kicker": "Depois",
+      "title": "Seu diário de viagem",
+      "body": "O que você viveu e os nomes de quem tornou isso possível, para que a amizade continue viva.",
+      "img": "/assets/pattern-steps.png",
+      "photo": "1568805778734-f0a5a77d7272"
+    }
+  ],
+  "palabras": [
+    {
+      "word": "Sunqu",
+      "meaning": "Coração",
+      "color": "#736d47"
+    },
+    {
+      "word": "Añay",
+      "meaning": "Obrigado",
+      "color": "#df5f0c"
+    },
+    {
+      "word": "Ayni",
+      "meaning": "Reciprocidade",
+      "color": "#766d44"
+    }
+  ],
+  "pasos": [
+    {
+      "n": "01",
+      "title": "Escolha como sentir o Peru",
+      "body": "Você é apaixonado por história, comida ou por conhecer gente? Conte o que move você e montamos a viagem a partir daí, não de um catálogo."
+    },
+    {
+      "n": "02",
+      "title": "Criamos com você",
+      "body": "Um Travel Advisor monta sua viagem sob medida, com preço e altitude claros desde o primeiro dia."
+    },
+    {
+      "n": "03",
+      "title": "Acompanhamos você sempre",
+      "body": "Antes de voar, durante cada etapa e depois de voltar para casa."
+    }
+  ],
+  "anfitriones": [
+    "tejedora",
+    "picantera",
+    "familia"
+  ],
+  "instagram": [
+    {
+      "img": "1526697675318-89790adec369",
+      "href": "#"
+    },
+    {
+      "img": "1568805778734-f0a5a77d7272",
+      "href": "#"
+    },
+    {
+      "img": "1535400255456-984241443b29",
+      "href": "#"
+    },
+    {
+      "img": "1578362646678-a1b282e43ff8",
+      "href": "#"
+    },
+    {
+      "img": "1730424508745-29ea708ae698",
+      "href": "#"
+    },
+    {
+      "img": "1559160671-cc23bc25eb94",
+      "href": "#"
+    }
+  ],
+  "diario": {
+    "cantidad": 3
+  }
+}

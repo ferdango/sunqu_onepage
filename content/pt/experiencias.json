@@ -1,0 +1,387 @@
+{
+  "_info": "Experiencias de un día o medio día (catálogo de descubre.html). En WordPress: tipo de contenido «Experiencias». Cada experiencia tiene además su ficha (experiencia.html?e=<slug>): resumen, datos, itinerario, incluye, noIncluye, llevar, notas y galeria.",
+  "items": [
+    {
+      "slug": "lima-colonial-y-catacumbas-de-san-francisco",
+      "t": "Lima colonial e as catacumbas de San Francisco",
+      "place": "Centro Histórico, Lima",
+      "dest": "lima",
+      "img": "https://limaexperience.com/wp-content/uploads/2024/10/IMG_7911-1.jpg",
+      "alt": "154 m",
+      "dur": "2 horas · tarde",
+      "c": [
+        "historia",
+        "sabor"
+      ],
+      "resumen": "Ao cair da tarde, você percorre a pé o centro histórico de Lima: do Parque de la Muralla às catacumbas sob o convento de San Francisco, onde milhares de limenhos foram enterrados durante a Colônia. Você passa pela antiga estação de trem e termina na Plaza Mayor. Duas horas para sentir a Lima dos vice-reis.",
+      "datos": [
+        [
+          "Duração",
+          "2 horas"
+        ],
+        [
+          "Horário",
+          "16h30 às 18h30 (encontro às 16h15)"
+        ],
+        [
+          "Ponto de encontro",
+          "Parque de la Muralla, Jr. Amazonas 101, Centro Histórico"
+        ],
+        [
+          "Idiomas",
+          "Espanhol e inglês"
+        ],
+        [
+          "Grupo",
+          "Pequeno"
+        ],
+        [
+          "Saídas",
+          "Todos os dias"
+        ]
+      ],
+      "itinerario": [
+        [
+          "16h30",
+          "Parque de la Muralla: introdução à cultura e à sociedade limenha, com o cerro San Cristóbal à frente."
+        ],
+        [
+          "16h50",
+          "Igreja e convento de San Francisco: o claustro, a biblioteca e as catacumbas subterrâneas. Provamos churros peruanos."
+        ],
+        [
+          "17h40",
+          "Casa de la Literatura: a antiga estação de trem, as línguas originárias do Peru e sua primeira ferrovia (fechada às segundas-feiras)."
+        ],
+        [
+          "18h",
+          "Plaza Mayor: história e arquitetura diante do Palácio do Governo e da Catedral."
+        ]
+      ],
+      "incluye": [
+        "Guia credenciado que fala inglês",
+        "Grupo pequeno",
+        "Ingressos"
+      ],
+      "noIncluye": [
+        "Refeições",
+        "Gorjetas",
+        "Seguro-viagem",
+        "Busca na sua hospedagem (opcional, com custo): Barranco 15h40, Miraflores 15h45, San Isidro 15h55 e Centro 16h."
+      ],
+      "llevar": [
+        "Jaqueta leve",
+        "Protetor solar, óculos de sol e boné",
+        "Tênis",
+        "Passaporte físico, uma foto nítida dele ou o documento com que você entrou no Peru (carteira de motorista não vale)"
+      ],
+      "notas": [
+        "Não é adequado para cadeiras de rodas nem carrinhos de bebê.",
+        "Cancelamento gratuito até 24 horas antes.",
+        "Em feriados, os horários podem mudar e alguns lugares podem fechar."
+      ],
+      "galeria": [
+        "https://limaexperience.com/wp-content/uploads/2024/10/IMG_64942-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/10/IMG_7854-1.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/08/IMG_6931-1-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/08/IMG_8994-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/10/IMG_3588-1-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/08/IMG_3638-scaled.jpg"
+      ],
+      "fuente": "https://limaexperience.com/product/a-fun-lima-city-tour-and-catacombs-all-included/"
+    },
+    {
+      "slug": "museo-larco-el-peru-antes-de-los-incas",
+      "t": "Museu Larco: o Peru antes dos incas",
+      "place": "Pueblo Libre, Lima",
+      "dest": "lima",
+      "img": "https://limaexperience.com/wp-content/uploads/2025/07/IMG_4267-2-scaled.jpg",
+      "alt": "154 m",
+      "dur": "1h15 · manhã",
+      "c": [
+        "historia"
+      ],
+      "resumen": "Antes dos incas, houve milhares de anos de história. No Museu Larco, um casarão do século XVIII construído sobre uma pirâmide pré-colombiana, você os descobre com um guia: a religião dos Andes, os têxteis, os rituais, o ouro e a famosa galeria erótica, o «Kama Sutra andino».",
+      "datos": [
+        [
+          "Duração",
+          "1 hora e 15 minutos"
+        ],
+        [
+          "Horário",
+          "Das 11h30 às 12h45 (encontro às 11h25)"
+        ],
+        [
+          "Ponto de encontro",
+          "Entrada principal do Museu Larco"
+        ],
+        [
+          "Idiomas",
+          "Inglês e espanhol"
+        ],
+        [
+          "Grupo",
+          "Pequeno (também privativo)"
+        ],
+        [
+          "Saídas",
+          "Todos os dias"
+        ]
+      ],
+      "itinerario": [
+        [
+          "11h25",
+          "Encontro com seu guia na entrada principal."
+        ],
+        [
+          "11h30",
+          "Introdução à história e à religião dos Andes e do Peru."
+        ],
+        [
+          "12h15",
+          "Galeria erótica, o «Kama Sutra andino»: como pensavam as culturas antigas."
+        ],
+        [
+          "12h30",
+          "Cultura e têxteis, sacrifício e morte no Peru antigo, e a sala de ouro e joias."
+        ],
+        [
+          "12h45",
+          "Fim da visita."
+        ]
+      ],
+      "incluye": [
+        "Guia credenciado que fala inglês",
+        "Ingressos",
+        "Grupo pequeno"
+      ],
+      "noIncluye": [
+        "Refeições",
+        "Gorjetas",
+        "Seguro-viagem",
+        "Busca na sua hospedagem (opcional, com custo): Barranco 10h40, Miraflores 10h45, Centro 10h50 e San Isidro 10h55; retorno às 13h15."
+      ],
+      "llevar": [
+        "Jaqueta leve",
+        "Tênis",
+        "Passaporte físico, uma foto nítida dele ou o documento com que você entrou no Peru (carteira de motorista não vale)"
+      ],
+      "notas": [
+        "Chegue 10 minutos antes do horário de encontro.",
+        "O museu abre todos os dias, das 9h às 19h.",
+        "Cancelamento gratuito até 24 horas antes.",
+        "Em feriados, os horários podem mudar."
+      ],
+      "galeria": [
+        "https://limaexperience.com/wp-content/uploads/2025/07/IMG_41271-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2025/07/IMG_4160-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2025/07/IMG_42239-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2025/07/IMG_4218-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2025/07/IMG_4521-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2025/07/IMG_4222-scaled.jpg"
+      ],
+      "fuente": "https://limaexperience.com/product/tour-museo-larco/"
+    },
+    {
+      "slug": "huaca-pucllana-de-noche-y-cena",
+      "t": "Huaca Pucllana à noite, com jantar diante da pirâmide",
+      "place": "Miraflores, Lima",
+      "dest": "lima",
+      "img": "1771258938427-d96882cfac28",
+      "alt": "79 m",
+      "dur": "3h30 · noite",
+      "c": [
+        "historia",
+        "sabor"
+      ],
+      "resumen": "Ao cair da noite, a Huaca Pucllana se ilumina no meio de Miraflores. Com um guia, você percorre esta pirâmide de adobe que a cultura Lima ergueu entre os anos 200 e 700, hoje cercada de prédios modernos, e depois janta no restaurante da huaca, com a pirâmide iluminada diante da sua mesa.",
+      "datos": [
+        [
+          "Duração",
+          "Cerca de 3 horas e meia"
+        ],
+        [
+          "Horário",
+          "A partir das 18h45; o jantar começa ao final da visita"
+        ],
+        [
+          "Ponto de encontro",
+          "Entrada da Huaca Pucllana, calle General Borgoño, quadra 8, Miraflores"
+        ],
+        [
+          "Idiomas",
+          "Espanhol e inglês"
+        ],
+        [
+          "Grupo",
+          "Pequeno (também privativo)"
+        ],
+        [
+          "Saídas",
+          "De quarta a domingo, exceto no primeiro domingo de cada mês"
+        ]
+      ],
+      "itinerario": [
+        [
+          "18h45",
+          "Encontro com seu guia na entrada da huaca, já iluminada."
+        ],
+        [
+          "19h",
+          "Percurso noturno: a pirâmide foi erguida com adobes colocados de lado, como livros numa estante, uma técnica que, segundo os arqueólogos, a ajudava a resistir aos terremotos."
+        ],
+        [
+          "19h45",
+          "O que acontecia aqui: as cerimônias e oferendas da cultura Lima, os túmulos que os wari deixaram depois e o que os arqueólogos continuam encontrando."
+        ],
+        [
+          "20h",
+          "Jantar no restaurante Huaca Pucllana, com a pirâmide iluminada diante da sua mesa."
+        ],
+        [
+          "21h45",
+          "Fim da experiência, aproximadamente."
+        ]
+      ],
+      "incluye": [
+        "Guia que fala espanhol e inglês",
+        "Ingresso noturno para a Huaca Pucllana",
+        "Jantar no restaurante Huaca Pucllana (seu Travel Advisor confirma o menu na reserva)"
+      ],
+      "noIncluye": [
+        "Bebidas que não estejam no menu",
+        "Gorjetas",
+        "Seguro-viagem",
+        "Busca e retorno à sua hospedagem (opcional, com custo)"
+      ],
+      "llevar": [
+        "Jaqueta leve: as noites de Lima são frescas",
+        "Tênis confortável",
+        "Passaporte físico, uma foto nítida dele ou o documento com que você entrou no Peru (carteira de motorista não vale)"
+      ],
+      "notas": [
+        "À noite, faz-se o circuito noturno, sem subir à parte mais alta da pirâmide.",
+        "Não há visitas noturnas às segundas, às terças nem no primeiro domingo de cada mês.",
+        "Se você tiver alguma restrição alimentar, avise-nos ao reservar.",
+        "Em feriados, os horários podem mudar."
+      ],
+      "galeria": [
+        "1771258938427-d96882cfac28",
+        "1687835073280-fd0f002062d2",
+        "1687835070928-510e95804d84"
+      ],
+      "fuente": "https://museos.cultura.pe/museos/museo-de-sitio-pucllana"
+    },
+    {
+      "slug": "huacachina-vinedo-tubulares-y-picnic",
+      "t": "Huacachina: vinícola, buggies e piquenique ao pôr do sol",
+      "place": "Paracas · Huacachina, Ica",
+      "dest": "ica",
+      "img": "https://limaexperience.com/wp-content/uploads/2024/09/oasis-huacachina-scaled.jpg",
+      "alt": "406 m",
+      "dur": "Dia inteiro · saindo de Lima",
+      "c": [
+        "sabor",
+        "gente"
+      ],
+      "resumen": "Um dia inteiro saindo de Lima: almoço na vinícola La Caravedo, em Ica, onde se faz pisco há mais de 400 anos; o oásis de Huacachina; buggies e sandboard pelas dunas; e um piquenique para ver o sol se pôr sobre o deserto.",
+      "datos": [
+        [
+          "Duração",
+          "Dia inteiro (cerca de 16 horas)"
+        ],
+        [
+          "Partida",
+          "Entre 6h20 e 6h45, na sua hospedagem no Centro, em San Isidro, Miraflores ou Barranco"
+        ],
+        [
+          "Retorno",
+          "Por volta das 23h, no mesmo local"
+        ],
+        [
+          "Idioma",
+          "Inglês"
+        ],
+        [
+          "Grupo",
+          "Ônibus de 35 lugares"
+        ],
+        [
+          "Saídas",
+          "Todos os dias"
+        ]
+      ],
+      "itinerario": [
+        [
+          "6h30",
+          "Busca e ônibus até Paracas, cerca de 4 horas e meia de viagem."
+        ],
+        [
+          "11h20",
+          "Paracas: seu guia recebe você e a viagem segue no ônibus dele."
+        ],
+        [
+          "12h50",
+          "Vinícola La Caravedo: visita, almoço e degustação de pisco opcional."
+        ],
+        [
+          "14h30",
+          "A caminho de Huacachina."
+        ],
+        [
+          "15h10",
+          "Oásis de Huacachina: tempo livre para caminhar e tirar fotos. Você pode encomendar seu jantar para viagem."
+        ],
+        [
+          "16h",
+          "Buggies pelas dunas durante duas horas, com sandboard para deslizar."
+        ],
+        [
+          "18h",
+          "Piquenique nas dunas ao pôr do sol."
+        ],
+        [
+          "18h30",
+          "Retorno a Lima."
+        ]
+      ],
+      "incluye": [
+        "Busca e retorno à sua hospedagem",
+        "Ônibus com ar-condicionado, USB e banheiro",
+        "Guia credenciado que fala inglês",
+        "Visita e almoço na vinícola (opções vegetarianas e veganas)",
+        "Buggies e sandboard, com capacete",
+        "Piquenique ao pôr do sol",
+        "Ingressos"
+      ],
+      "noIncluye": [
+        "Café da manhã e jantar",
+        "Bebidas alcoólicas após a degustação",
+        "Gorjetas"
+      ],
+      "llevar": [
+        "Passaporte físico (envie uma foto 24 horas antes)",
+        "Tomar café da manhã antes da busca",
+        "Jaqueta impermeável e corta-vento",
+        "Protetor solar, óculos de sol e boné",
+        "Calça confortável e tênis (nada de sandálias)"
+      ],
+      "notas": [
+        "Menores precisam de autorização dos pais para os buggies.",
+        "Quem pesa mais de 100 kg paga um assento adicional no buggy ou no ônibus.",
+        "Gestantes só podem ir em tour privativo e até o quarto mês.",
+        "Se estiver nublado, o pôr do sol pode não ser visível.",
+        "Cancelamento gratuito até 24 horas antes."
+      ],
+      "galeria": [
+        "https://limaexperience.com/wp-content/uploads/2024/09/OASIS-AT-NIGHT-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/09/caravedo-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/09/IMG_9115-1-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/09/IMG_4783-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2025/07/IMG_0214-scaled.jpg",
+        "https://limaexperience.com/wp-content/uploads/2024/09/picnic-1-scaled.jpg"
+      ],
+      "fuente": "https://limaexperience.com/product/huacachina-tour-vineyard-buggy-and-desert-picnic/"
+    }
+  ]
+}

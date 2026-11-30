@@ -4,7 +4,7 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<!-- SEO: en producción server/index.php reemplaza el bloque siguiente (título, descripción, canonical, Open Graph y datos estructurados) -->
-		<!-- sunqu:seo --><meta name="description" content="Bewertungen, Fotos und Videos von Reisenden und der Sunqu-Shop, um Peru mit dir zu tragen."><link rel="canonical" href="https://sunqujourneys.com/de/recuerda.html"><link rel="alternate" hreflang="es" href="https://sunqujourneys.com/recuerda.html"><link rel="alternate" hreflang="en" href="https://sunqujourneys.com/en/recuerda.html"><link rel="alternate" hreflang="fr" href="https://sunqujourneys.com/fr/recuerda.html"><link rel="alternate" hreflang="de" href="https://sunqujourneys.com/de/recuerda.html"><link rel="alternate" hreflang="it" href="https://sunqujourneys.com/it/recuerda.html"><link rel="alternate" hreflang="ru" href="https://sunqujourneys.com/ru/recuerda.html"><link rel="alternate" hreflang="x-default" href="https://sunqujourneys.com/en/recuerda.html"><link rel="icon" href="/assets/favicon-32.png" type="image/png"><!-- /sunqu:seo -->
+		<!-- sunqu:seo --><meta name="description" content="Bewertungen, Fotos und Videos von Reisenden und der Sunqu-Shop, um Peru mit dir zu tragen."><link rel="canonical" href="https://sunqujourneys.com/de/recuerda.html"><link rel="alternate" hreflang="es" href="https://sunqujourneys.com/recuerda.html"><link rel="alternate" hreflang="en" href="https://sunqujourneys.com/en/recuerda.html"><link rel="alternate" hreflang="pt" href="https://sunqujourneys.com/pt/recuerda.html"><link rel="alternate" hreflang="fr" href="https://sunqujourneys.com/fr/recuerda.html"><link rel="alternate" hreflang="de" href="https://sunqujourneys.com/de/recuerda.html"><link rel="alternate" hreflang="it" href="https://sunqujourneys.com/it/recuerda.html"><link rel="alternate" hreflang="ru" href="https://sunqujourneys.com/ru/recuerda.html"><link rel="alternate" hreflang="x-default" href="https://sunqujourneys.com/en/recuerda.html"><link rel="icon" href="/assets/favicon-32.png" type="image/png"><!-- /sunqu:seo -->
 		<link rel="stylesheet" href="/css/recuerda.min.css">
 		<!-- Contenido (WordPress o content/*.json) y después el runtime: ver js/sunqu-content.js -->
 		<script>window.SUNQU_I18N_DIC={"Mi grupo": "Meine Gruppe", "ene": "Jan.", "feb": "Feb.", "mar": "März", "abr": "Apr.", "may": "Mai", "jun": "Juni", "jul": "Juli", "ago": "Aug.", "sep": "Sept.", "oct": "Okt.", "nov": "Nov.", "dic": "Dez.", "No se pudo cargar la verificación. Vuelve a intentarlo.": "Die Überprüfung konnte nicht geladen werden. Bitte versuch es noch einmal.", "No pudimos verificar el envío. Vuelve a intentarlo.": "Wir konnten das Absenden nicht überprüfen. Bitte versuch es noch einmal.", "La verificación tardó demasiado. Vuelve a intentarlo.": "Die Überprüfung hat zu lange gedauert. Bitte versuch es noch einmal.", "medir cómo se usa la web": "zu messen, wie die Website genutzt wird", "medir nuestros anuncios": "unsere Werbung zu messen", "Cookies de medición": "Mess-Cookies", "Con tu permiso usamos cookies para %s.": "Mit deiner Erlaubnis verwenden wir Cookies, um %s.", "y": "und", "Nunca enviamos lo que escribes en los formularios.": "Wir senden nie, was du in die Formulare schreibst.", "Protección de datos": "Datenschutz", "Solo necesarias": "Nur notwendige", "Aceptar": "Akzeptieren", "No encontramos ese país.": "Wir haben dieses Land nicht gefunden.", "Busca tu país": "Suche dein Land", "Elige un país de la lista.": "Wähle ein Land aus der Liste.", "Países": "Länder", "Busca un país o un código": "Suche ein Land oder eine Vorwahl", "Prefijo del país": "Ländervorwahl", "Escribe un número de celular válido.": "Gib eine gültige Handynummer ein.", "Adultos": "Erwachsene", "11 años o más": "11 Jahre oder älter", "Niños": "Kinder", "De 3 a 10 años": "3 bis 10 Jahre", "Bebés": "Babys", "De 0 a 2 años": "0 bis 2 Jahre", "1 habitación": "1 Zimmer", "{n} habitaciones": "{n} Zimmer", "1 huésped": "1 Gast", "{n} huéspedes": "{n} Gäste", "Necesito {habitaciones}, {huespedes}": "Ich brauche {habitaciones}, {huespedes}", "Habitación {n}": "Zimmer {n}", "Menos {categoria} en la habitación {n}": "Weniger {categoria} in Zimmer {n}", "Más {categoria} en la habitación {n}": "Mehr {categoria} in Zimmer {n}", "Quitar habitación": "Zimmer entfernen", "Agregar habitación": "Zimmer hinzufügen"};</script>
@@ -206,6 +206,7 @@
 							<h1 class="rc-title" data-reveal="">Was du aus Peru mitnimmst<em>.</em></h1>
 							<div class="rc-hero-row">
 								<p class="sj-lead" data-reveal="">Videos, Fotos und Kommentare von Reisenden, die eine Journey erlebt, ein Souvenir mit Namen gekauft oder Sunqu-Merch mitgenommen haben.</p>
+								<sc-if value="{{ hasReviews }}" hint-placeholder-val="{{ true }}">
 								<div class="rc-stats" data-reveal="" data-delay="120">
 									<div>
 										<span class="rc-stat-v">{{ avg }}<span class="rc-stat-s" aria-hidden="true">★</span></span>
@@ -214,8 +215,10 @@
 									<div><span class="rc-stat-v">{{ nVideos }}</span><span class="rc-stat-k">Videos</span></div>
 									<div><span class="rc-stat-v">{{ nPhotos }}</span><span class="rc-stat-k">Fotos</span></div>
 								</div>
+								</sc-if>
 							</div>
 						</div>
+						<sc-if value="{{ hasReviews }}" hint-placeholder-val="{{ true }}">
 						<div class="rc-bar">
 							<div class="sj-in rc-bar-in">
 								<div class="rc-tabs" role="group" aria-label="Art der Bewertung">
@@ -230,7 +233,21 @@
 								</div>
 							</div>
 						</div>
+						</sc-if>
 						<div class="sj-in">
+							<sc-if value="{{ noReviews }}" hint-placeholder-val="{{ false }}">
+								<div class="rc-first" data-reveal="">
+									<img src="/assets/diamond-lime.png" alt="" class="rc-first-iso">
+									<div>
+										<h2>Die ersten Geschichten werden gerade geschrieben.</h2>
+										<p>Wir veröffentlichen nur echte Bewertungen von Menschen, die mit Sunqu gereist sind. Bist du mit uns gereist? Erzähl uns, wie es war, und deine Geschichte erscheint hier.</p>
+									</div>
+									<div class="rc-first-actions">
+										<a href="#comparte" class="btn btn-primary">Bewertung schreiben<img src="/assets/diamond-lime.png" alt="" class="sj-iso"></a>
+										<a href="{{ site.instagram }}" target="_blank" rel="noopener" class="btn btn-secondary rc-first-ig">Die Reise auf Instagram ansehen<img src="/assets/diamond-olive.png" alt="" class="sj-iso"></a>
+									</div>
+								</div>
+							</sc-if>
 							<div class="rc-wall">
 								<sc-for list="{{ wall }}" as="r" hint-placeholder-count="12">
 									<article class="rc-card rc-k-{{ r.kind }} {{ r.playCls }}" data-reveal="">
@@ -593,8 +610,9 @@ class Component extends DCLogic {
   TOPIC_ICON = SunquView.TOPIC_ICON;
   PLAT = SunquView.PLAT;
   AV = ['#83b300', '#f4a700', '#df5f0c', '#9fb4a8', '#d8cfae'];
-  // Reseñas de ejemplo (sample: true muestra la etiqueta «Ejemplo»). Para una reseña real: sample: false y, si es de Instagram o TikTok, su enlace en `url`.
-  REVIEWS = SunquView.REVIEWS;
+  // Solo se muestran reseñas reales: las de ejemplo (sample: true) no salen en la web, para no mostrar una nota ni
+  // comentarios que no existen. Para publicar una reseña real: sample: false y, si es de Instagram o TikTok, su enlace en `url`.
+  REVIEWS = SunquView.REVIEWS.filter((r) => !r.sample);
   // Merch de las aplicaciones del manual de marca (precios de referencia)
   PRODUCTS = SunquView.PRODUCTS;
   CATS = SunquView.CATS;
@@ -780,7 +798,7 @@ class Component extends DCLogic {
       avg, nComments: String(count('comment')), nVideos: String(count('video')), nPhotos: String(count('photo')),
       tabs: [['todo', 'Alle'], ['video', 'Videos'], ['photo', 'Fotos'], ['comment', 'Kommentare']].map(([k, label]) => ({ label, n: String(count(k)), on: st.type === k ? 'true' : 'false', pick: () => this.setState({ type: k }) })),
       topics: Object.keys(this.TOPICS).map((k) => ({ label: this.TOPICS[k], icon: this.TOPIC_ICON[k], on: st.topic === k ? 'true' : 'false', pick: () => this.setState((s) => ({ topic: s.topic === k ? '' : k })) })),
-      wall, noWall: wall.length === 0,
+      wall, noWall: all.length > 0 && wall.length === 0, hasReviews: all.length > 0, noReviews: all.length === 0,
 
       v, viewCls: cur ? 'is-open' : '', viewHidden: cur ? 'false' : 'true',
       viewBackdrop: (e) => { if (e.target === e.currentTarget) this.closeView(); }, closeView: () => this.closeView(),

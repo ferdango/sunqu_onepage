@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Genera la web en otros idiomas para la versión estática (GitHub Pages): /en/, /fr/, /de/, /it/ y /ru/.
+Genera la web en otros idiomas para la versión estática (GitHub Pages): /en/, /pt/, /fr/, /de/, /it/ y /ru/.
 
 Las páginas en español de la raíz son la fuente. Para cada idioma, este script:
   · traduce las 9 plantillas con i18n/<idioma>.json ({texto en español: traducción}), con las mismas reglas que el
@@ -27,8 +27,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOMINIO = 'https://sunqujourneys.com'
-IDIOMAS = ['en', 'fr', 'de', 'it', 'ru']
-LOCALES = {'es': 'es_PE', 'en': 'en_US', 'fr': 'fr_FR', 'de': 'de_DE', 'it': 'it_IT', 'ru': 'ru_RU'}
+IDIOMAS = ['en', 'pt', 'fr', 'de', 'it', 'ru']
+LOCALES = {'es': 'es_PE', 'en': 'en_US', 'pt': 'pt_BR', 'fr': 'fr_FR', 'de': 'de_DE', 'it': 'it_IT', 'ru': 'ru_RU'}
 PLANTILLAS = ['index.html', 'journey.html', 'experiencia.html', 'descubre.html', 'recuerda.html', 'blog.html', 'articulo.html', 'mice.html', 'terminos.html', 'reclamaciones.html']
 # Páginas fijas: descripción (Sunqu › Sitio › SEO) y hreflang. Las de journey, experiencia y artículo dependen del parámetro.
 SEO = {'index.html': 'inicio', 'descubre.html': 'descubre', 'recuerda.html': 'recuerda', 'blog.html': 'diario', 'mice.html': 'mice', 'terminos.html': 'terminos', 'reclamaciones.html': 'reclamaciones'}

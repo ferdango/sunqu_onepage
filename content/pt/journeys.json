@@ -1,0 +1,672 @@
+{
+  "_info": "Journeys. Cada journey tiene datos base y cuatro bloques: ficha (journey.html), plan (consejos, notas y temporada), catalogo (tarjeta de descubre.html) e inicio (tarjeta de la portada). En WordPress: tipo de contenido «Journeys». principios y galeria son comunes a todas las fichas.",
+  "items": [
+    {
+      "slug": "costa-andes-amazonia",
+      "title": "O Peru completo: costa, Andes e Amazônia",
+      "c": [
+        "historia",
+        "gente"
+      ],
+      "days": "14 dias",
+      "alt": "5.036 m",
+      "ficha": {
+        "momentAlt": "Selva de Tambopata",
+        "sub": "Da costa à selva",
+        "route": [
+          "Lima",
+          "Paracas",
+          "Huacachina",
+          "Arequipa",
+          "Colca",
+          "Titicaca",
+          "Cusco",
+          "Machu Picchu",
+          "Tambopata"
+        ],
+        "what": "Journey de 14 dias pela costa, pelos Andes e pela Amazônia: Lima, Ica, Arequipa, o Colca, o Titicaca, Cusco, Machu Picchu e Tambopata.",
+        "whatLong": "Catorze dias para cruzar as três regiões do Peru: o deserto de Ica, os Andes do sul com o Colca, o Titicaca e Cusco, e a selva de Tambopata.",
+        "storyTitle": "Três regiões, uma só viagem.",
+        "story": [
+          "Você sobe aos poucos, como deve ser: começa ao nível do mar, passa por Arequipa (2.335 m) e pelo Colca, e quando chega a Cusco seu corpo já conhece a altitude. No final, você desce para a selva.",
+          "No caminho, você dorme uma noite na casa de uma família na ilha de Amantaní, no lago Titicaca, e duas noites em um lodge às margens do rio Tambopata."
+        ],
+        "how": "06",
+        "howText": "Acompanhamos você antes, durante e depois: traslados, trens, ônibus noturnos e uma pessoa da nossa equipe disponível 24 horas, todos os dias da viagem.",
+        "hosts": [
+          "tejedora",
+          "familia"
+        ],
+        "vivTitle": "Catorze dias, do deserto à selva.",
+        "vivText": "Toque em cada dia para ver o que você vive e onde dorme.",
+        "chartTitle": "Do nível do mar a 5.036 m, e de volta à selva.",
+        "chartText": "A altitude sobe por etapas: Arequipa, o Colca e o Titicaca, antes de Cusco e Vinicunca. Toque em um ponto da curva para ver cada dia.",
+        "kicker": "Journey · A história · As pessoas",
+        "price": "Preço de acordo com suas datas",
+        "priceShort": "De acordo com suas datas",
+        "priceKicker": "Preço de acordo com suas datas",
+        "priceNote": "seu Travel Advisor envia em menos de 48 horas",
+        "altLabel": "Altitude máxima",
+        "region": "Lima · Ica · Arequipa · Titicaca · Cusco · Amazônia",
+        "card": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+        "why": "Para quem quer entender o Peru inteiro: o deserto, os Andes, o lago Titicaca e a selva, em uma só viagem.",
+        "moment": "Sua primeira noite na selva de Tambopata, ouvindo a floresta depois de cruzar todo o Peru.",
+        "mp": null,
+        "itin": [
+          {
+            "t": "Lima, de petisco em petisco",
+            "m": 154,
+            "stage": "DESCUBRE",
+            "body": "Buscamos você no aeroporto. À tarde, você percorre o centro histórico de Lima, Patrimônio da Humanidade, e seus mercados provando 12 petiscos peruanos. Para fechar, um pisco sour, se você quiser."
+          },
+          {
+            "t": "Do mar ao deserto",
+            "m": 406,
+            "stage": "VIVE",
+            "body": "Lancha até as ilhas Ballestas, lar de lobos-marinhos e pinguins-de-humboldt, passando pelo Candelabro, um desenho gigante na areia cuja origem ninguém sabe ao certo. Almoço em um vinhedo de pisco e passeio de buggy com sandboard em Huacachina até o pôr do sol."
+          },
+          {
+            "t": "A Cidade Branca",
+            "m": 2335,
+            "stage": "DESCUBRE",
+            "body": "Voo para Arequipa e passeio privativo pelo centro colonial, construído com sillar, uma pedra vulcânica branca: por isso a chamam de Cidade Branca. Ao fundo, o vulcão Misti."
+          },
+          {
+            "t": "Rumo ao Colca",
+            "m": 3635,
+            "stage": "CONECTA",
+            "body": "Você cruza os Andes rumo ao cânion do Colca, quase duas vezes mais profundo que o Grand Canyon, e termina o dia em águas termais. Noite em Chivay."
+          },
+          {
+            "t": "O voo do condor",
+            "m": 3827,
+            "stage": "VIVE",
+            "body": "Do mirante do Colca você vê o condor-andino planar, com até três metros de envergadura. Depois, estrada para Puno, a porta de entrada do Titicaca."
+          },
+          {
+            "t": "Uma noite no lago",
+            "m": 3850,
+            "stage": "CONECTA",
+            "body": "Você navega pelo Titicaca, o lago navegável mais alto do mundo: primeiro as ilhas flutuantes dos Uros, feitas à mão com totora, e depois Amantaní, onde você janta e dorme na casa de uma família local."
+          },
+          {
+            "t": "Taquile e a estrada para Cusco",
+            "m": 3810,
+            "stage": "VIVE",
+            "body": "Ilha de Taquile, onde os homens tecem e seus têxteis são Patrimônio Cultural Imaterial da Humanidade. À noite, ônibus para Cusco."
+          },
+          {
+            "t": "A capital inca",
+            "m": 3400,
+            "stage": "DESCUBRE",
+            "body": "Passeio privativo por Cusco, a capital do império inca, onde você verá muros incas sob igrejas coloniais. Encerramento em seus mirantes."
+          },
+          {
+            "t": "O Vale Sagrado",
+            "m": 2800,
+            "stage": "VIVE",
+            "body": "As salinas de Maras, trabalhadas desde antes dos incas; os terraços circulares de Moray; os tecidos de Chinchero e Ollantaytambo, um povoado inca que continua habitado. À tarde, trem panorâmico para Aguas Calientes."
+          },
+          {
+            "t": "Primeiro a pedra",
+            "m": 2430,
+            "stage": "VIVE",
+            "body": "Machu Picchu com guia privativo: a cidadela inca do século XV, uma das novas sete maravilhas do mundo. Retorno de trem e traslado privativo para Cusco."
+          },
+          {
+            "t": "A Montanha Colorida",
+            "m": 5036,
+            "stage": "VIVE",
+            "body": "Caminhada até Vinicunca, a Montanha Colorida, a mais de 5.000 m: suas faixas vêm dos minerais da terra. À noite, ônibus para Puerto Maldonado."
+          },
+          {
+            "t": "O rio Tambopata",
+            "m": 200,
+            "stage": "CONECTA",
+            "body": "Você navega pelo rio Tambopata até o lodge, em uma das regiões com mais vida do planeta. Caminhada guiada pela selva e saída noturna para ver macacos, jacarés e aves."
+          },
+          {
+            "t": "A collpa das araras",
+            "m": 200,
+            "stage": "VIVE",
+            "body": "Ao amanhecer, centenas de papagaios e araras chegam à collpa Chuncho para comer argila. Depois, lagos e trilhas da selva."
+          },
+          {
+            "t": "Despedida da selva",
+            "m": 183,
+            "stage": "RECUERDA",
+            "body": "Última manhã na selva, retorno de barco a Puerto Maldonado e assistência para a sua partida."
+          }
+        ],
+        "momentImg": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+        "slides": [
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+            "caption": "Huacachina · piquenique ao pôr do sol"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_2400-scaled-r4pe9lu4wxs4ybz0uephpksidc3o1g0lffomjidhmw.jpg",
+            "caption": "Maras · Vale Sagrado"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "caption": "Machu Picchu"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+            "caption": "Tambopata · a selva"
+          }
+        ]
+      },
+      "plan": {
+        "tips": [
+          "Os voos internos e os hotéis de Lima, Arequipa, Puno e Cusco não estão incluídos: seu Travel Advisor faz a cotação à parte.",
+          "Para a selva, leve só o necessário: o restante da bagagem fica guardado sem custo até a sua volta.",
+          "No trem para Machu Picchu, você embarca com bagagem de mão de até 5 kg."
+        ],
+        "access": "Há madrugadas, dois ônibus noturnos e caminhadas em altitude (Vinicunca passa dos 5.000 m). Avise-nos com antecedência se você tiver alguma condição médica ou restrição alimentar.",
+        "season": {
+          "text": "Costa, Andes e selva têm climas diferentes no mesmo dia. De maio a setembro, os Andes e a Amazônia estão na estação seca: céu limpo na serra e menos chuva na selva; Lima, por outro lado, amanhece cinzenta e fresca.",
+          "clima": "Deserto, serra e selva",
+          "temp": "De 0 °C a 32 °C",
+          "cal": "De maio a setembro",
+          "months": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "catalogo": {
+        "orden": 1,
+        "kicker": "Journey · 14 dias da costa à selva",
+        "why": "Para quem quer entender o Peru inteiro: o deserto, os Andes, o lago Titicaca e a selva, em uma só viagem.",
+        "region": "Lima · Ica · Arequipa · Titicaca · Cusco · Amazônia",
+        "dest": [
+          "lima",
+          "ica",
+          "arequipa",
+          "titicaca",
+          "cusco",
+          "machu",
+          "amazonia"
+        ],
+        "dur": "journey",
+        "price": 0,
+        "priceKicker": "Preço de acordo com suas datas",
+        "kw": "ballestas huacachina arequipa colca condor titicaca uros amantani taquile cusco machu picchu vinicunca montanha colorida tambopata selva amazonia amazônia",
+        "imagenes": [
+          "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+          "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg"
+        ]
+      },
+      "inicio": {
+        "region": "Lima · Ica · Arequipa · Titicaca · Cusco · Amazônia",
+        "price": "Preço de acordo com suas datas",
+        "icon": "/assets/diamond-teal.png",
+        "ph": "Foto — Huacachina",
+        "why": "Para quem quer entender o Peru inteiro: o deserto, os Andes, o lago Titicaca e a selva, em uma só viagem.",
+        "moment": "Sua primeira noite na selva de Tambopata, ouvindo a floresta depois de cruzar todo o Peru.",
+        "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg"
+      }
+    },
+    {
+      "slug": "esencial-con-amazonia",
+      "title": "O essencial do Peru, com a Amazônia",
+      "c": [
+        "historia",
+        "sabor"
+      ],
+      "days": "10 dias",
+      "alt": "5.036 m",
+      "ficha": {
+        "momentAlt": "Selva de Tambopata",
+        "sub": "Deserto, montanha e selva",
+        "route": [
+          "Lima",
+          "Paracas",
+          "Huacachina",
+          "Cusco",
+          "Vale Sagrado",
+          "Machu Picchu",
+          "Vinicunca",
+          "Tambopata"
+        ],
+        "what": "Journey de 10 dias por Lima, Ica, Cusco, Machu Picchu e a selva de Tambopata.",
+        "whatLong": "Um journey de 10 dias com o essencial do Peru: os sabores de Lima, o deserto de Ica, Cusco e Machu Picchu, a Montanha Colorida e duas noites na Amazônia.",
+        "storyTitle": "O imprescindível, sem pressa.",
+        "story": [
+          "Dez dias bastam para o deserto, os Andes e a selva se a ordem for a certa: primeiro a costa, depois Cusco com um dia livre para você se aclimatar e, por fim, a Amazônia.",
+          "Em Cusco e Machu Picchu, um guia só para você; na selva, duas noites em um lodge às margens do rio Tambopata."
+        ],
+        "how": "02",
+        "howText": "Contamos a história: em Cusco e Machu Picchu você tem um guia privativo para que cada pedra faça sentido, e não seja só uma foto.",
+        "hosts": [
+          "tejedora"
+        ],
+        "vivTitle": "Dez dias, da costa à selva.",
+        "vivText": "Toque em cada dia para ver o que você vive e onde dorme.",
+        "chartTitle": "Do nível do mar a 5.036 m.",
+        "chartText": "Você chega a Cusco no terceiro dia e tem um dia livre antes de subir a Vinicunca. Toque em um ponto da curva para ver cada dia.",
+        "kicker": "Journey · A história · A comida",
+        "price": "Preço de acordo com suas datas",
+        "priceShort": "De acordo com suas datas",
+        "priceKicker": "Preço de acordo com suas datas",
+        "priceNote": "seu Travel Advisor envia em menos de 48 horas",
+        "altLabel": "Altitude máxima",
+        "region": "Lima · Ica · Cusco · Machu Picchu · Amazônia",
+        "card": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+        "why": "Para quem tem dez dias e não quer escolher entre Machu Picchu e a Amazônia: aqui você vive as duas.",
+        "moment": "Sua primeira noite no lodge, ouvindo a selva.",
+        "mp": null,
+        "itin": [
+          {
+            "t": "Lima, de petisco em petisco",
+            "m": 154,
+            "stage": "DESCUBRE",
+            "body": "Buscamos você no aeroporto. À tarde, você percorre o centro histórico de Lima, Patrimônio da Humanidade, e seus mercados provando 12 petiscos peruanos. Para fechar, um pisco sour, se você quiser."
+          },
+          {
+            "t": "Do mar ao deserto",
+            "m": 406,
+            "stage": "VIVE",
+            "body": "Lancha até as ilhas Ballestas, lar de lobos-marinhos e pinguins-de-humboldt, passando pelo Candelabro, um desenho gigante na areia cuja origem ninguém sabe ao certo. Almoço em um vinhedo de pisco e passeio de buggy com sandboard em Huacachina até o pôr do sol."
+          },
+          {
+            "t": "A capital inca",
+            "m": 3400,
+            "stage": "DESCUBRE",
+            "body": "Voo para Cusco e passeio privativo pela capital do império inca, onde você verá muros incas sob igrejas coloniais. Encerramento em seus mirantes."
+          },
+          {
+            "t": "O Vale Sagrado",
+            "m": 2800,
+            "stage": "VIVE",
+            "body": "As salinas de Maras, trabalhadas desde antes dos incas; os terraços circulares de Moray; os tecidos de Chinchero e Ollantaytambo, um povoado inca que continua habitado. À tarde, trem panorâmico para Aguas Calientes."
+          },
+          {
+            "t": "Primeiro a pedra",
+            "m": 2430,
+            "stage": "VIVE",
+            "body": "Machu Picchu com guia privativo: a cidadela inca do século XV, uma das novas sete maravilhas do mundo. Retorno de trem e traslado privativo para Cusco."
+          },
+          {
+            "t": "Um dia para você",
+            "m": 3400,
+            "stage": "CONECTA",
+            "body": "Dia livre em Cusco para descansar, caminhar sem rumo ou provar a cozinha local."
+          },
+          {
+            "t": "A Montanha Colorida",
+            "m": 5036,
+            "stage": "VIVE",
+            "body": "Caminhada até Vinicunca, a Montanha Colorida, a mais de 5.000 m: suas faixas vêm dos minerais da terra. À noite, ônibus para Puerto Maldonado."
+          },
+          {
+            "t": "O rio Tambopata",
+            "m": 200,
+            "stage": "CONECTA",
+            "body": "Você navega pelo rio Tambopata até o lodge, em uma das regiões com mais vida do planeta. Caminhada guiada pela selva e saída noturna para ver macacos, jacarés e aves."
+          },
+          {
+            "t": "A collpa das araras",
+            "m": 200,
+            "stage": "VIVE",
+            "body": "Ao amanhecer, centenas de papagaios e araras chegam à collpa Chuncho para comer argila. Depois, lagos e trilhas da selva."
+          },
+          {
+            "t": "Despedida da selva",
+            "m": 183,
+            "stage": "RECUERDA",
+            "body": "Última manhã na selva, retorno de barco a Puerto Maldonado e assistência para a sua partida."
+          }
+        ],
+        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg",
+        "slides": [
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_8024-scaled-rof6spxtm9d8zssztwiwrrbu97w0gqz31pwle4nf60.jpg",
+            "caption": "Huacachina · piquenique ao pôr do sol"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/2A4F0E76-D246-4A02-8BFC-AA83373A5BCF-1-scaled-qwyqogdjk48v5nu25vypga2p7v5lbsk2chr1ko1214.jpg",
+            "caption": "Cusco"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "caption": "Machu Picchu"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-Copia-de-Copia-de-Copia-de-Copia-de-Montana-de-colores-1-scaled-r4pffaye3cv1zlekcxkotjzn1okui2jxhtj1yejrm0.jpg",
+            "caption": "Vinicunca"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+            "caption": "Tambopata · a selva"
+          }
+        ]
+      },
+      "plan": {
+        "tips": [
+          "Os voos internos e os hotéis de Lima e Cusco não estão incluídos: seu Travel Advisor faz a cotação à parte.",
+          "Use o dia livre em Cusco para se aclimatar antes de subir a Vinicunca.",
+          "Para a selva, leve só o necessário: o restante da bagagem fica guardado sem custo até a sua volta."
+        ],
+        "access": "Há madrugadas, um ônibus noturno e caminhadas em altitude (Vinicunca passa dos 5.000 m). Avise-nos com antecedência se você tiver alguma condição médica ou restrição alimentar.",
+        "season": {
+          "text": "Costa, Andes e selva têm climas diferentes no mesmo dia. De maio a setembro, os Andes e a Amazônia estão na estação seca: céu limpo na serra e menos chuva na selva; Lima, por outro lado, amanhece cinzenta e fresca.",
+          "clima": "Deserto, serra e selva",
+          "temp": "De 0 °C a 32 °C",
+          "cal": "De maio a setembro",
+          "months": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "catalogo": {
+        "orden": 2,
+        "kicker": "Journey · 10 dias de deserto, montanha e selva",
+        "why": "Para quem tem dez dias e não quer escolher entre Machu Picchu e a Amazônia: aqui você vive as duas.",
+        "region": "Lima · Ica · Cusco · Machu Picchu · Amazônia",
+        "dest": [
+          "lima",
+          "ica",
+          "cusco",
+          "machu",
+          "amazonia"
+        ],
+        "dur": "journey",
+        "price": 0,
+        "priceKicker": "Preço de acordo com suas datas",
+        "kw": "lima petiscos ballestas vinhedo pisco huacachina cusco vale sagrado maras moray machu picchu vinicunca montanha colorida tambopata selva amazonia amazônia",
+        "imagenes": [
+          "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg"
+        ]
+      },
+      "inicio": {
+        "region": "Lima · Ica · Cusco · Machu Picchu · Amazônia",
+        "price": "Preço de acordo com suas datas",
+        "icon": "/assets/diamond-lime.png",
+        "ph": "Foto — Selva de Tambopata",
+        "why": "Para quem tem dez dias e não quer escolher entre Machu Picchu e a Amazônia: aqui você vive as duas.",
+        "moment": "Sua primeira noite no lodge, ouvindo a selva.",
+        "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg"
+      }
+    },
+    {
+      "slug": "lo-mejor-del-peru",
+      "title": "O melhor do Peru em 9 dias",
+      "c": [
+        "sabor",
+        "historia"
+      ],
+      "days": "9 dias",
+      "alt": "5.036 m",
+      "ficha": {
+        "momentAlt": "Lagoa Humantay",
+        "sub": "De Lima aos Andes",
+        "route": [
+          "Lima",
+          "Paracas",
+          "Huacachina",
+          "Cusco",
+          "Vale Sagrado",
+          "Machu Picchu",
+          "Humantay",
+          "Vinicunca"
+        ],
+        "what": "Journey de 9 dias por Lima, Ica, Cusco e Machu Picchu, com as caminhadas até Humantay e Vinicunca.",
+        "whatLong": "Um journey de 9 dias com o melhor da costa e dos Andes: Lima, Paracas e Huacachina, Cusco, o Vale Sagrado, Machu Picchu, a lagoa Humantay, uma aula de culinária e a Montanha Colorida.",
+        "storyTitle": "A altitude, aos poucos.",
+        "story": [
+          "Depois de Machu Picchu vem um dia livre em Cusco: o corpo se acostuma à altitude antes das duas grandes caminhadas da viagem, Humantay e Vinicunca.",
+          "Entre uma e outra, uma manhã no mercado com um chef e uma aula para cozinhar com ele um prato peruano."
+        ],
+        "how": "or",
+        "howText": "Do mercado à cozinha: no dia 8 você percorre um mercado de Cusco com um chef e cozinha com ele o que vocês compraram juntos.",
+        "hosts": [
+          "tejedora"
+        ],
+        "vivTitle": "Nove dias, da costa à montanha.",
+        "vivText": "Toque em cada dia para ver o que você vive e onde dorme.",
+        "chartTitle": "Do nível do mar a 5.036 m.",
+        "chartText": "Você chega a Cusco no terceiro dia e descansa no sexto, antes de Humantay e Vinicunca. Toque em um ponto da curva para ver cada dia.",
+        "kicker": "Journey · A comida · A história",
+        "price": "Preço de acordo com suas datas",
+        "priceShort": "De acordo com suas datas",
+        "priceKicker": "Preço de acordo com suas datas",
+        "priceNote": "seu Travel Advisor envia em menos de 48 horas",
+        "altLabel": "Altitude máxima",
+        "region": "Lima · Ica · Cusco · Machu Picchu",
+        "card": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
+        "why": "Para quem ama comer bem e caminhar entre montanhas: dos petiscos de Lima à lagoa Humantay, com Machu Picchu no meio do caminho.",
+        "moment": "Chegar à lagoa Humantay, turquesa ao pé das montanhas nevadas, e ficar em silêncio.",
+        "mp": null,
+        "itin": [
+          {
+            "t": "Lima, de petisco em petisco",
+            "m": 154,
+            "stage": "DESCUBRE",
+            "body": "Buscamos você no aeroporto. À tarde, você percorre o centro histórico de Lima, Patrimônio da Humanidade, e seus mercados provando 12 petiscos peruanos. Para fechar, um pisco sour, se você quiser."
+          },
+          {
+            "t": "Do mar ao deserto",
+            "m": 406,
+            "stage": "VIVE",
+            "body": "Lancha até as ilhas Ballestas, lar de lobos-marinhos e pinguins-de-humboldt, passando pelo Candelabro, um desenho gigante na areia cuja origem ninguém sabe ao certo. Almoço em um vinhedo de pisco e passeio de buggy com sandboard em Huacachina até o pôr do sol."
+          },
+          {
+            "t": "A capital inca",
+            "m": 3400,
+            "stage": "DESCUBRE",
+            "body": "Voo para Cusco e passeio privativo pela capital do império inca, onde você verá muros incas sob igrejas coloniais. Encerramento em um mirante sobre a cidade."
+          },
+          {
+            "t": "O Vale Sagrado",
+            "m": 2800,
+            "stage": "VIVE",
+            "body": "As salinas de Maras, trabalhadas desde antes dos incas; os terraços circulares de Moray; os tecidos de Chinchero e Ollantaytambo, um povoado inca que continua habitado. À tarde, trem panorâmico para Aguas Calientes."
+          },
+          {
+            "t": "Primeiro a pedra",
+            "m": 2430,
+            "stage": "VIVE",
+            "body": "Machu Picchu com guia privativo: a cidadela inca do século XV, uma das novas sete maravilhas do mundo. Retorno de trem e traslado privativo para Cusco."
+          },
+          {
+            "t": "Descanso",
+            "m": 3400,
+            "stage": "CONECTA",
+            "body": "Dia livre em Cusco para descansar, caminhar ou provar a cozinha local."
+          },
+          {
+            "t": "A lagoa Humantay",
+            "m": 4200,
+            "stage": "VIVE",
+            "body": "Caminhada de dia inteiro até a lagoa Humantay, de águas turquesa que nascem do degelo do nevado Humantay."
+          },
+          {
+            "t": "Do mercado à cozinha",
+            "m": 3400,
+            "stage": "CONECTA",
+            "body": "Você percorre um mercado local com um chef, entre algumas das mais de 3.000 variedades de batata do Peru, e cozinha com ele um prato tradicional."
+          },
+          {
+            "t": "A Montanha Colorida",
+            "m": 5036,
+            "stage": "RECUERDA",
+            "body": "Caminhada até Vinicunca, a Montanha Colorida, a mais de 5.000 m: suas faixas vêm dos minerais da terra. Depois, traslado ao aeroporto de Cusco para a sua partida."
+          }
+        ],
+        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+        "slides": [
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/2026/04/oasis-huacachina-scaled.jpg",
+            "caption": "Huacachina · o oásis"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/2025/09/IMG_2205-scaled.jpg",
+            "caption": "Machu Picchu"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+            "caption": "Lagoa Humantay"
+          },
+          {
+            "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_30319-scaled.jpg",
+            "caption": "Cusco"
+          }
+        ]
+      },
+      "plan": {
+        "tips": [
+          "Os voos internos e a hospedagem não estão incluídos: seu Travel Advisor faz a cotação à parte.",
+          "Não pule o dia livre em Cusco: nos dois dias seguintes você caminha acima dos 4.000 m.",
+          "No trem para Machu Picchu, você embarca com bagagem de mão de até 5 kg."
+        ],
+        "access": "Há madrugadas e duas caminhadas de dia inteiro em altitude (Humantay e Vinicunca). Avise-nos com antecedência se você tiver alguma condição médica ou restrição alimentar.",
+        "season": {
+          "text": "De maio a setembro a serra fica seca e com céu limpo, a melhor época para as caminhadas até Humantay e Vinicunca; Lima, por outro lado, amanhece cinzenta e fresca.",
+          "clima": "Costa cinzenta, serra ensolarada",
+          "temp": "De 0 °C a 22 °C",
+          "cal": "De maio a setembro",
+          "months": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "catalogo": {
+        "orden": 3,
+        "kicker": "Journey · 9 dias entre a costa e os Andes",
+        "why": "Para quem ama comer bem e caminhar entre montanhas: dos petiscos de Lima à lagoa Humantay, com Machu Picchu no meio do caminho.",
+        "region": "Lima · Ica · Cusco · Machu Picchu",
+        "dest": [
+          "lima",
+          "ica",
+          "cusco",
+          "machu"
+        ],
+        "dur": "journey",
+        "price": 0,
+        "priceKicker": "Preço de acordo com suas datas",
+        "kw": "lima petiscos ballestas vinhedo pisco huacachina cusco vale sagrado machu picchu humantay lagoa vinicunca montanha colorida aula de culinária mercado",
+        "imagenes": [
+          "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
+          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg"
+        ]
+      },
+      "inicio": {
+        "region": "Lima · Ica · Cusco · Machu Picchu",
+        "price": "Preço de acordo com suas datas",
+        "icon": "/assets/diamond-yellow.png",
+        "ph": "Foto — Peru",
+        "why": "Para quem ama comer bem e caminhar entre montanhas: dos petiscos de Lima à lagoa Humantay, com Machu Picchu no meio do caminho.",
+        "moment": "Chegar à lagoa Humantay, turquesa ao pé das montanhas nevadas, e ficar em silêncio.",
+        "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg"
+      }
+    }
+  ],
+  "principios": [
+    {
+      "id": "01",
+      "kicker": "01 · Escolhemos",
+      "title": "Poucas coisas, bem escolhidas",
+      "q": "Não enchemos o seu dia de visitas: escolhemos o que realmente vale o seu tempo.",
+      "bg": "#1c1c1c",
+      "fg": "#e9eef1",
+      "photo": "1567597243073-2d274aabecec"
+    },
+    {
+      "id": "02",
+      "kicker": "02 · Contamos",
+      "title": "Contamos a história para você",
+      "q": "Você não só entra nos lugares: entende o que aconteceu ali e por que isso importa.",
+      "bg": "#83b300",
+      "fg": "#1c1c1c",
+      "photo": "1640525040855-52d40e5f6372"
+    },
+    {
+      "id": "06",
+      "kicker": "06 · Acompanhamos você",
+      "title": "Antes, durante e depois",
+      "q": "Estamos com você desde que você sonha com a viagem até voltar para casa.",
+      "bg": "#48725E",
+      "fg": "#e9eef1",
+      "photo": "1730423284218-a8a7e9422ebf"
+    },
+    {
+      "id": "or",
+      "kicker": "Como se vive",
+      "title": "Do prato à origem",
+      "q": "Você percorre o mercado, descobre de onde vem cada ingrediente e cozinha com as próprias mãos.",
+      "bg": "#df5f0c",
+      "fg": "#1c1c1c",
+      "photo": "1632913582499-381c7c798787"
+    }
+  ],
+  "galeria": [
+    {
+      "img": "1526697675318-89790adec369",
+      "ratio": "3/4"
+    },
+    {
+      "img": "1568805778734-f0a5a77d7272",
+      "ratio": "4/3"
+    },
+    {
+      "img": "1535400255456-984241443b29",
+      "ratio": "4/3"
+    },
+    {
+      "img": "1578362646678-a1b282e43ff8",
+      "ratio": "3/4"
+    },
+    {
+      "img": "1730424508745-29ea708ae698",
+      "ratio": "3/4"
+    },
+    {
+      "img": "1559160671-cc23bc25eb94",
+      "ratio": "4/3"
+    },
+    {
+      "img": "1567597243073-2d274aabecec",
+      "ratio": "4/3"
+    },
+    {
+      "img": "1720788768057-8c20ae94c69a",
+      "ratio": "3/4"
+    }
+  ]
+}

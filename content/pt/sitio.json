@@ -1,0 +1,115 @@
+{
+  "_info": "Ajustes globales del sitio: contacto, redes, empresa, SEO de las páginas fijas y taxonomías (conceptos, destinos, duraciones). En WordPress: Sunqu › Sitio.",
+  "contacto": {
+    "email": "sunqujourneys@gmail.com",
+    "telefono": "+51 966 461 384",
+    "telefonoHref": "+51966461384",
+    "oficina": "Lima, Peru",
+    "whatsapp": "51966461384"
+  },
+  "redes": {
+    "youtube": "#",
+    "instagram": "https://www.instagram.com/sunquviajes/",
+    "facebook": "#",
+    "tiktok": "#",
+    "instagramUsuario": "@sunquviajes"
+  },
+  "empresa": {
+    "name": "Sunqu Journeys Perú S.A.C.",
+    "ruc": "20613289969",
+    "address": "Lima, Peru"
+  },
+  "seo": {
+    "paginas": {
+      "inicio": {
+        "title": "Sunqu Journeys — Viagens sob medida ao coração do Peru",
+        "description": "Agência peruana de viagens sob medida. Viva a história, a culinária e as pessoas do Peru com guias locais e um Travel Advisor ao seu lado antes, durante e depois."
+      },
+      "descubre": {
+        "title": "Descubra journeys e experiências no Peru — Sunqu Journeys",
+        "description": "Journeys de 9 a 14 dias e experiências de um dia no Peru. Escolha pelo que interessa a você, pelo destino ou pelos dias que você tem."
+      },
+      "recuerda": {
+        "title": "Lembrar · Avaliações e loja — Sunqu Journeys",
+        "description": "Avaliações, fotos e vídeos de viajantes, e a loja da Sunqu para você vestir o Peru."
+      },
+      "diario": {
+        "title": "Diário Sunqu: guias e histórias para viajar ao Peru",
+        "description": "Guias para preparar sua viagem, a cozinha peruana e as comunidades que recebem você, contadas pela equipe da Sunqu."
+      },
+      "mice": {
+        "title": "MICE · Viagens corporativas no Peru — Sunqu Journeys",
+        "description": "Reuniões, viagens de incentivo, congressos e eventos no Peru, sob medida para sua empresa. Conte o que você precisa e enviaremos uma proposta."
+      },
+      "terminos": {
+        "title": "Termos e condições — Sunqu Journeys",
+        "description": "Estes termos explicam como você reserva com a Sunqu, como paga, o que acontece se precisar adiar ou cancelar e como cuidamos dos seus dados."
+      },
+      "reclamaciones": {
+        "title": "Livro de reclamações — Sunqu Journeys",
+        "description": "Se algo não saiu como prometemos, queremos saber. Folha de reclamação virtual conforme a Lei N° 29571."
+      }
+    }
+  },
+  "conceptos": [
+    {
+      "slug": "historia",
+      "label": "A história",
+      "icon": "/assets/diamond-orange.png"
+    },
+    {
+      "slug": "sabor",
+      "label": "A comida",
+      "icon": "/assets/diamond-yellow.png"
+    },
+    {
+      "slug": "gente",
+      "label": "As pessoas",
+      "icon": "/assets/diamond-lime.png"
+    }
+  ],
+  "destinos": [
+    {
+      "slug": "cusco",
+      "label": "Cusco e Vale Sagrado"
+    },
+    {
+      "slug": "machu",
+      "label": "Machu Picchu"
+    },
+    {
+      "slug": "arequipa",
+      "label": "Arequipa e Colca"
+    },
+    {
+      "slug": "lima",
+      "label": "Lima"
+    },
+    {
+      "slug": "ica",
+      "label": "Ica e Paracas"
+    },
+    {
+      "slug": "titicaca",
+      "label": "Lago Titicaca"
+    },
+    {
+      "slug": "amazonia",
+      "label": "Amazônia · Tambopata"
+    }
+  ],
+  "duraciones": [
+    {
+      "slug": "exp",
+      "label": "Experiências de um dia"
+    },
+    {
+      "slug": "escapada",
+      "label": "Escapadas · 3–4 dias"
+    },
+    {
+      "slug": "journey",
+      "label": "Journeys · 9–14 dias"
+    }
+  ]
+}

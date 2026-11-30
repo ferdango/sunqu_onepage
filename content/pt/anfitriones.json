@@ -1,0 +1,32 @@
+{
+  "_info": "Anfitriones (Sunqu Collective). Los usan la portada (Conecta) y la ficha de cada journey. En WordPress: tipo de contenido «Anfitriones».",
+  "items": [
+    {
+      "slug": "tejedora",
+      "role": "Tecelã",
+      "place": "Chinchero, Cusco",
+      "teach": "tingimento natural e tear de cintura.",
+      "img": "1646282994817-1f1949198d2a",
+      "alt": "Tecelã tingindo lã com corantes naturais",
+      "altInicio": "Tecelã tingindo lã com corantes naturais"
+    },
+    {
+      "slug": "picantera",
+      "role": "Picantera",
+      "place": "Arequipa",
+      "teach": "um prato de picantería, a cozinha tradicional de Arequipa, e você leva a receita.",
+      "img": "1783347064224-4ff2a1b55251",
+      "alt": "Cozinheira servindo comida em um mercado",
+      "altInicio": "Cozinheira servindo comida em um mercado"
+    },
+    {
+      "slug": "familia",
+      "role": "Família local",
+      "place": "Ilha Amantaní, lago Titicaca",
+      "teach": "a vida deles no lago: você janta e dorme na casa da família.",
+      "img": "1730423284218-a8a7e9422ebf",
+      "alt": "Família local",
+      "altInicio": "Retrato — família local"
+    }
+  ]
+}

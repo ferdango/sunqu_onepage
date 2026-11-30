@@ -1,0 +1,121 @@
+{
+  "_info": "Tienda de merch (recuerda.html#tienda). Precios en USD. En WordPress: tipo de contenido «Productos».",
+  "categorias": [
+    {
+      "slug": "todo",
+      "label": "Tudo"
+    },
+    {
+      "slug": "ropa",
+      "label": "Roupas"
+    },
+    {
+      "slug": "accesorios",
+      "label": "Acessórios"
+    },
+    {
+      "slug": "papeleria",
+      "label": "Papelaria e arte"
+    }
+  ],
+  "items": [
+    {
+      "id": "polo",
+      "name": "Camiseta Sunqu · Flor andina",
+      "cat": "ropa",
+      "price": 24,
+      "img": "/assets/merch/polo.jpg",
+      "desc": "Algodão penteado com a estampa andina da Sunqu.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "tag": "Roupas",
+      "pos": "center"
+    },
+    {
+      "id": "gorra",
+      "name": "Boné Sunqu",
+      "cat": "ropa",
+      "price": 18,
+      "img": "/assets/merch/gorra.jpg",
+      "desc": "Cinza, com o símbolo da Sunqu bordado na frente.",
+      "sizes": [],
+      "tag": "Tamanho único",
+      "pos": "center 35%"
+    },
+    {
+      "id": "chaleco",
+      "name": "Colete acolchoado Sunqu",
+      "cat": "ropa",
+      "price": 59,
+      "img": "/assets/merch/chaleco.jpg",
+      "desc": "Leve e quentinho, para as noites frias dos Andes.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "tag": "Roupas",
+      "pos": "center 30%"
+    },
+    {
+      "id": "bolso",
+      "name": "Bolsa transversal Sunqu",
+      "cat": "accesorios",
+      "price": 34,
+      "img": "/assets/merch/bolso.jpg",
+      "desc": "Verde-floresta, com bolsos na frente para o dia a dia.",
+      "sizes": [],
+      "tag": "Acessório",
+      "pos": "center"
+    },
+    {
+      "id": "llaveros",
+      "name": "Chaveiros Sunqu · kit com 2",
+      "cat": "accesorios",
+      "price": 9,
+      "img": "/assets/merch/llaveros.jpg",
+      "desc": "Metal esmaltado, em branco e verde-limão.",
+      "sizes": [],
+      "tag": "Souvenir",
+      "pos": "center"
+    },
+    {
+      "id": "pines",
+      "name": "Pins Sunqu · kit com 4",
+      "cat": "accesorios",
+      "price": 12,
+      "img": "/assets/merch/pines.jpg",
+      "desc": "Os símbolos da Sunqu, para sua mochila ou sua jaqueta.",
+      "sizes": [],
+      "tag": "Souvenir",
+      "pos": "center"
+    },
+    {
+      "id": "lapiceros",
+      "name": "Canetas Sunqu · kit com 6",
+      "cat": "papeleria",
+      "price": 14,
+      "img": "/assets/merch/lapiceros.jpg",
+      "desc": "Uma para cada cor da Sunqu.",
+      "sizes": [],
+      "tag": "Papelaria",
+      "pos": "center"
+    },
+    {
+      "id": "poster",
+      "name": "Pôster Sunqu · Símbolos",
+      "cat": "papeleria",
+      "price": 22,
+      "img": "/assets/merch/poster.jpg",
+      "desc": "Impressão A2 em papel fosco.",
+      "sizes": [],
+      "tag": "Arte",
+      "pos": "center"
+    }
+  ]
+}
