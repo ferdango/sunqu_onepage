@@ -351,10 +351,20 @@
     var ko = function (e) { medir('form_error', ctx); throw e; };
     if (!CFG.api) {
       if (CFG.env === 'production') return Promise.reject(new Error('Formularios sin configurar: falta WORDPRESS_API_URL')).catch(ko);
-      return Promise.resolve({ local: true }).then(ok);
+      // Web estática (GitHub Pages): no hay servidor que reciba el formulario. La solicitud se arma como mensaje y se
+      // abre WhatsApp (o el correo, para la hoja de reclamación) con el texto listo: la persona solo presiona Enviar.
+      // Se abre aquí, dentro del clic en «Enviar», para que el navegador no lo bloquee.
+      var r = entrega(tipo, datos || {});
+      ctx.method = r.wa ? 'whatsapp' : 'email';
+      try {
+        if (r.wa) window.open(r.wa, '_blank', 'noopener');
+        else if (r.mail) window.location.href = r.mail;
+      } catch (e) {}
+      return Promise.resolve(r).then(ok);
     }
     return verificacion().then(function (token) {
-      var cuerpo = token ? Object.assign({}, datos || {}, { _ts: token }) : (datos || {});
+      var cuerpo = Object.assign({}, datos || {}, token ? { _ts: token } : {});
+      delete cuerpo._etiquetas; delete cuerpo._resumen;
       // ?lang=: los mensajes de error de WordPress llegan en el idioma de la página
       return fetch(String(CFG.api).replace(/\/$/, '') + '/sunqu/v1/formularios/' + tipo + (LANG !== 'es' ? '?lang=' + LANG : ''), {
         method: 'POST',
@@ -368,6 +378,48 @@
         return j;
       });
     }).then(ok, ko);
+  }
+
+  // Mensaje de un formulario para enviarlo por WhatsApp o correo (web estática). Devuelve { local, texto, wa, mail }.
+  function entrega(tipo, d) {
+    var s = site(window.SUNQU || {}), L = [], et = d._etiquetas || {}, v = function (k) { if (et[k]) return et[k]; var x = d[k]; return Array.isArray(x) ? x.filter(Boolean).join(', ') : String(x == null ? '' : x).trim(); };
+    var add = function (k, val) { if (val) L.push(k + ': ' + val); };
+    var asunto;
+    if (Array.isArray(d._resumen)) {
+      d._resumen.forEach(function (r) { add(r[0], String(r[1] == null ? '' : r[1]).trim()); });
+    } else {
+      add(t('Nombre'), v('nombre'));
+      add(t('Correo'), v('email'));
+      add(t('Celular'), (v('celular_prefijo') + ' ' + v('celular')).trim());
+      add(t('País'), v('pais_nombre') || v('pais'));
+      if (tipo === 'solicitud') {
+        var g = [];
+        try { g = JSON.parse(v('grupo') || '[]'); } catch (e) {}
+        if (g.length) {
+          var n = g.reduce(function (a, h) { return [a[0] + (+h[0] || 0), a[1] + (+h[1] || 0), a[2] + (+h[2] || 0)]; }, [0, 0, 0]);
+          add(t('Viajeros'), n[0] + ' ' + t('adultos') + (n[1] ? ', ' + n[1] + ' ' + t('niños') : '') + (n[2] ? ', ' + n[2] + ' ' + t('bebés') : '') + ' · ' + g.length + ' ' + (g.length === 1 ? t('habitación') : t('habitaciones')));
+        }
+        add(t('Cuándo'), v('mes'));
+        add(t('Me interesa'), v('sentir'));
+        add(t('Guardados'), v('guardados'));
+        add(t('Mensaje'), v('mensaje'));
+        add(t('Página'), v('pagina') || window.location.href.split('#')[0]);
+      } else {
+        add(t('Estrellas'), d.estrellas ? String(d.estrellas) + '/5' : '');
+        add(t('Tema'), v('tema'));
+        add(t('Reseña'), v('texto'));
+        add(t('Enlace'), v('enlace'));
+      }
+    }
+    var intro = tipo === 'solicitud' ? t('Hola Sunqu, quiero diseñar mi viaje al Perú.')
+      : tipo === 'reclamacion' ? t('Hoja de reclamación — Libro de reclamaciones de Sunqu Journeys')
+      : t('Hola Sunqu, les dejo mi reseña.');
+    asunto = tipo === 'solicitud' ? t('Solicitud de viaje') : tipo === 'reclamacion' ? t('Hoja de reclamación') + (d.codigo ? ' ' + d.codigo : '') : t('Mi reseña de Sunqu');
+    var texto = intro + '\n\n' + L.join('\n');
+    var mail = s.email ? 'mailto:' + s.email + '?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(texto) : '';
+    // La hoja de reclamación va por correo (deja constancia escrita); lo demás, por WhatsApp si hay número.
+    var wa = tipo !== 'reclamacion' && s.wa ? 'https://wa.me/' + s.wa + '?text=' + encodeURIComponent(texto) : '';
+    return { local: true, texto: texto, wa: wa, mail: mail };
   }
 
   // Verificación anti-bots opcional (Cloudflare Turnstile). Solo con TURNSTILE_SITE_KEY en el .env de la web
@@ -409,6 +461,20 @@
       if (k in o) o[k] = [].concat(o[k], v); else o[k] = v;
     });
     try { o._t = Math.round(performance.now()); } catch (e) {}
+    // Lo que la persona vio (texto de la opción elegida), para el mensaje de WhatsApp o correo de la web estática.
+    // No viaja a WordPress: enviar lo quita.
+    var et = {};
+    try {
+      Array.prototype.forEach.call(form.elements, function (el) {
+        if (!el.name) return;
+        var txt = '';
+        if (el.tagName === 'SELECT' && el.selectedIndex >= 0 && el.value) txt = el.options[el.selectedIndex].text;
+        else if ((el.type === 'radio' || el.type === 'checkbox') && el.checked && el.closest('label')) txt = el.closest('label').textContent;
+        txt = txt.replace(/\s+/g, ' ').trim();
+        if (txt) et[el.name] = et[el.name] ? et[el.name] + ', ' + txt : txt;
+      });
+    } catch (e) {}
+    o._etiquetas = et;
     return o;
   }
 

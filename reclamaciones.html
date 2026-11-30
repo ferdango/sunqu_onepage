@@ -209,8 +209,15 @@
 							<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
 								<div class="blueprint rl-done" role="status">
 									<img src="assets/diamond-lime.png" alt="" class="rl-done-iso">
-									<h2>Recibimos tu reclamación.</h2>
-									<p>Gracias por decírnoslo. Guarda este código para hacer seguimiento: te enviaremos una copia de la hoja a {{ done.email }} y te responderemos en un plazo máximo de 15 días hábiles.</p>
+									<sc-if value="{{ done.direct }}" hint-placeholder-val="{{ true }}">
+										<h2>Recibimos tu reclamación.</h2>
+										<p>Gracias por decírnoslo. Guarda este código para hacer seguimiento: te enviaremos una copia de la hoja a {{ done.email }} y te responderemos en un plazo máximo de 15 días hábiles.</p>
+									</sc-if>
+									<sc-if value="{{ done.handoff }}" hint-placeholder-val="{{ false }}">
+										<h2>Último paso: envíanos tu hoja por correo.</h2>
+										<p>Abrimos tu correo con la hoja ya escrita. Solo presiona Enviar: desde que la recibimos, te respondemos en un plazo máximo de 15 días hábiles. Guarda este código para hacer seguimiento.</p>
+										<a href="{{ done.mail }}" class="btn btn-primary" style="align-self:flex-start">Abrir mi correo<img src="assets/diamond-lime.png" alt="" class="sj-iso"></a>
+									</sc-if>
 									<span class="rl-code">{{ done.code }}</span>
 									<ul class="rl-sum">
 										<sc-for list="{{ done.rows }}" as="r" hint-placeholder-count="6">
@@ -475,9 +482,9 @@ class Component extends DCLogic {
         // Con WordPress, la hoja se registra en Sunqu › Reclamaciones, que asigna el código correlativo, y se envía
         // por correo al consumidor y a la empresa. Sin WordPress (vista previa) se muestra el código del navegador.
         this.setState({ sending: true, sendError: '' });
-        SunquContent.enviar('reclamacion', { ...SunquContent.datosDe(e.currentTarget), codigo: code, identificacion: st.code, menor: !!st.minor }).then((r) => {
+        SunquContent.enviar('reclamacion', { ...SunquContent.datosDe(e.currentTarget), codigo: code, identificacion: st.code, menor: !!st.minor, _resumen: rows }).then((r) => {
           const codigo = (r && r.codigo) || code;
-          this.setState({ sending: false, sent: true, done: { code: codigo, email: g('email'), rows: rows.map(([k, v]) => ({ k, v })) } }, () => {
+          this.setState({ sending: false, sent: true, done: { code: codigo, email: g('email'), mail: (r && r.local && r.mail) || '', direct: !(r && r.local && r.mail), handoff: !!(r && r.local && r.mail), rows: rows.map(([k, v]) => ({ k, v })) } }, () => {
             const el = document.getElementById('hoja'); if (el) { window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 60, behavior: 'smooth' }); el.focus({ preventScroll: true }); }
           });
         }, () => this.setState({ sending: false, sendError: 'No pudimos registrar tu hoja de reclamación. Inténtalo de nuevo o escríbenos.' }));

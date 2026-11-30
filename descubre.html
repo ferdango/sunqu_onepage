@@ -452,8 +452,18 @@
 								<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
 									<div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start;padding:24px 0">
 										<img src="assets/diamond-lime.png" alt="" style="width:56px">
-										<h3 style="letter-spacing:-.02em;font-size:32px;margin:0;line-height:1.12">Añay, gracias. Recibimos tu solicitud.</h3>
-										<p style="margin:0;font-size:17px;color:#424244;max-width:40ch">Un Travel Advisor de Sunqu te escribirá en menos de 48 horas para empezar a diseñar tu viaje.</p>
+										<sc-if value="{{ sentDirect }}" hint-placeholder-val="{{ true }}">
+											<h3 style="letter-spacing:-.02em;font-size:32px;margin:0;line-height:1.12">Añay, gracias. Recibimos tu solicitud.</h3>
+											<p style="margin:0;font-size:17px;color:#424244;max-width:40ch">Un Travel Advisor de Sunqu te escribirá en menos de 48 horas para empezar a diseñar tu viaje.</p>
+										</sc-if>
+										<sc-if value="{{ sentHandoff }}" hint-placeholder-val="{{ false }}">
+											<h3 style="letter-spacing:-.02em;font-size:32px;margin:0;line-height:1.12">Último paso: envíanos tu solicitud.</h3>
+											<p style="margin:0;font-size:17px;color:#424244;max-width:42ch">Abrimos WhatsApp con tu solicitud ya escrita. Solo presiona Enviar y un Travel Advisor de Sunqu te responde en menos de 48 horas.</p>
+											<div style="display:flex;flex-wrap:wrap;gap:10px">
+												<sc-if value="{{ sentWaOn }}" hint-placeholder-val="{{ true }}"><a href="{{ sentWa }}" target="_blank" rel="noopener" class="btn btn-primary">Abrir WhatsApp<img src="assets/diamond-lime.png" alt="" class="sj-iso"></a></sc-if>
+												<a href="{{ sentMail }}" class="btn btn-secondary">Prefiero enviarla por correo<img src="assets/diamond-olive.png" alt="" class="sj-iso"></a>
+											</div>
+										</sc-if>
 										<sc-if value="{{ sentFavOn }}" hint-placeholder-val="{{ false }}">
 											<p class="sj-attach-ok"><img src="assets/diamond-lime.png" alt="">{{ sentFavText }}</p>
 										</sc-if>
@@ -938,7 +948,7 @@ class Component extends DCLogic {
         { n: '02', title: 'Diseñamos contigo', body: 'Un Travel Advisor arma tu viaje a medida, con precio y altitud claros desde el primer día.' },
         { n: '03', title: 'Te acompañamos siempre', body: 'Antes de volar, durante cada jornada y después de volver a casa.' },
       ],
-      notSent: !st.sent, sent: st.sent, attach: this.attachVals('#journeys'),
+      notSent: !st.sent, sent: st.sent, sentDirect: !st.sentWa && !st.sentMail, sentHandoff: !!(st.sentWa || st.sentMail), sentWaOn: !!st.sentWa, sentWa: st.sentWa || '#', sentMail: st.sentMail || '#', attach: this.attachVals('#journeys'),
       onbStart: () => { clearTimeout(this.onbAuto); this.onbStart(); },
       onb: (() => {
         const S = this.ONB, i = st.onbStep, stp = S[i], last = i === S.length - 1, n = Object.keys(st.fav).length;
@@ -959,7 +969,7 @@ class Component extends DCLogic {
         const a = this.attachVals(''), datos = { ...SunquContent.datosDe(e.currentTarget), pagina: SunquContent.origen() };
         this.setState({ sending: true, sendError: '' });
         SunquContent.enviar('solicitud', datos).then(
-          () => this.setState({ sent: true, sending: false, sentFav: a.on ? a.items.length : 0 }),
+          (r) => this.setState({ sent: true, sending: false, sentFav: a.on ? a.items.length : 0, sentWa: (r && r.wa) || '', sentMail: (r && r.mail) || '' }),
           () => this.setState({ sending: false, sendError: 'No pudimos enviar tu solicitud. Inténtalo de nuevo o escríbenos por WhatsApp.' })
         );
       },
