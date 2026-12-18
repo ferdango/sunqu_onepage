@@ -48,7 +48,7 @@
         "priceNote": "dein Travel Advisor schickt ihn dir innerhalb von 48 Stunden",
         "altLabel": "Maximale Höhe",
         "region": "Lima · Ica · Arequipa · Titicaca · Cusco · Amazonas",
-        "card": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+        "card": "/assets/journeys/huacachina-picnic-desierto.jpg",
         "why": "Für alle, die ganz Peru verstehen wollen: die Wüste, die Anden, den Titicacasee und den Regenwald, auf einer einzigen Reise.",
         "moment": "Deine erste Nacht im Regenwald von Tambopata, wenn du dem Wald lauschst, nachdem du ganz Peru durchquert hast.",
         "mp": null,
@@ -138,22 +138,22 @@
             "body": "Letzter Morgen im Regenwald, mit dem Boot zurück nach Puerto Maldonado und Unterstützung bei deiner Abreise."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+        "momentImg": "/assets/journeys/tambopata-atardecer-rio.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+            "img": "/assets/journeys/huacachina-picnic-desierto.jpg",
             "caption": "Huacachina · Picknick bei Sonnenuntergang"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_2400-scaled-r4pe9lu4wxs4ybz0uephpksidc3o1g0lffomjidhmw.jpg",
+            "img": "/assets/journeys/maras-salineras.jpg",
             "caption": "Maras · Heiliges Tal"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "img": "/assets/journeys/machu-picchu-amanecer.jpg",
             "caption": "Machu Picchu"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+            "img": "/assets/journeys/tambopata-atardecer-rio.jpg",
             "caption": "Tambopata · der Regenwald"
           }
         ]
@@ -205,8 +205,8 @@
         "priceKicker": "Preis je nach Reisedaten",
         "kw": "ballestas huacachina arequipa colca kondor titicaca uros amantani taquile cusco machu picchu regenbogenberg vinicunca tambopata regenwald dschungel amazonas",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg"
+          "/assets/journeys/huacachina-picnic-desierto.jpg",
+          "/assets/journeys/tambopata-atardecer-rio.jpg"
         ]
       },
       "inicio": {
@@ -216,7 +216,7 @@
         "ph": "Foto — Huacachina",
         "why": "Für alle, die ganz Peru verstehen wollen: die Wüste, die Anden, den Titicacasee und den Regenwald, auf einer einzigen Reise.",
         "moment": "Deine erste Nacht im Regenwald von Tambopata, wenn du dem Wald lauschst, nachdem du ganz Peru durchquert hast.",
-        "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg"
+        "img": "/assets/journeys/huacachina-picnic-desierto.jpg"
       }
     },
     {
@@ -264,7 +264,7 @@
         "priceNote": "dein Travel Advisor schickt ihn dir innerhalb von 48 Stunden",
         "altLabel": "Maximale Höhe",
         "region": "Lima · Ica · Cusco · Machu Picchu · Amazonas",
-        "card": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+        "card": "/assets/journeys/tambopata-puente-dosel.jpg",
         "why": "Für alle mit zehn Tagen, die sich nicht zwischen Machu Picchu und dem Amazonas entscheiden wollen: Hier erlebst du beides.",
         "moment": "Deine erste Nacht in der Lodge, wenn du dem Regenwald lauschst.",
         "mp": null,
@@ -330,26 +330,26 @@
             "body": "Letzter Morgen im Regenwald, mit dem Boot zurück nach Puerto Maldonado und Unterstützung bei deiner Abreise."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg",
+        "momentImg": "/assets/journeys/tambopata-lodge-aereo.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_8024-scaled-rof6spxtm9d8zssztwiwrrbu97w0gqz31pwle4nf60.jpg",
+            "img": "/assets/journeys/huacachina-picnic-atardecer.jpg",
             "caption": "Huacachina · Picknick bei Sonnenuntergang"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/2A4F0E76-D246-4A02-8BFC-AA83373A5BCF-1-scaled-qwyqogdjk48v5nu25vypga2p7v5lbsk2chr1ko1214.jpg",
+            "img": "/assets/journeys/cusco-plaza-armas.jpg",
             "caption": "Cusco"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "img": "/assets/journeys/machu-picchu-ciudadela.jpg",
             "caption": "Machu Picchu"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-Copia-de-Copia-de-Copia-de-Copia-de-Montana-de-colores-1-scaled-r4pffaye3cv1zlekcxkotjzn1okui2jxhtj1yejrm0.jpg",
+            "img": "/assets/journeys/vinicunca-alpacas.jpg",
             "caption": "Vinicunca"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+            "img": "/assets/journeys/tambopata-puente-dosel.jpg",
             "caption": "Tambopata · der Regenwald"
           }
         ]
@@ -399,8 +399,8 @@
         "priceKicker": "Preis je nach Reisedaten",
         "kw": "lima häppchen essen ballestas weingut pisco huacachina cusco heiliges tal maras moray machu picchu regenbogenberg vinicunca tambopata regenwald dschungel amazonas",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg"
+          "/assets/journeys/tambopata-puente-dosel.jpg",
+          "/assets/journeys/tambopata-lodge-aereo.jpg"
         ]
       },
       "inicio": {
@@ -410,7 +410,7 @@
         "ph": "Foto — Regenwald von Tambopata",
         "why": "Für alle mit zehn Tagen, die sich nicht zwischen Machu Picchu und dem Amazonas entscheiden wollen: Hier erlebst du beides.",
         "moment": "Deine erste Nacht in der Lodge, wenn du dem Regenwald lauschst.",
-        "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg"
+        "img": "/assets/journeys/tambopata-puente-dosel.jpg"
       }
     },
     {
@@ -458,7 +458,7 @@
         "priceNote": "dein Travel Advisor schickt ihn dir innerhalb von 48 Stunden",
         "altLabel": "Maximale Höhe",
         "region": "Lima · Ica · Cusco · Machu Picchu",
-        "card": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
+        "card": "/assets/journeys/machu-picchu-nubes.jpg",
         "why": "Für alle, die gutes Essen und Bergwanderungen lieben: von Limas Häppchen bis zur Humantay-Lagune, mit Machu Picchu dazwischen.",
         "moment": "An der Humantay-Lagune ankommen, türkis am Fuß der Schneegipfel, und still werden.",
         "mp": null,
@@ -518,22 +518,22 @@
             "body": "Wanderung nach Vinicunca, dem Regenbogenberg, auf über 5.000 m: Seine Streifen stammen von den Mineralien im Boden. Danach Transfer zum Flughafen Cusco für deine Abreise."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+        "momentImg": "/assets/journeys/laguna-humantay.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/oasis-huacachina-scaled.jpg",
+            "img": "/assets/journeys/huacachina-oasis.jpg",
             "caption": "Huacachina · die Oase"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2025/09/IMG_2205-scaled.jpg",
+            "img": "/assets/journeys/machu-picchu-panoramica.jpg",
             "caption": "Machu Picchu"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+            "img": "/assets/journeys/laguna-humantay.jpg",
             "caption": "Humantay-Lagune"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_30319-scaled.jpg",
+            "img": "/assets/journeys/cusco-tejados.jpg",
             "caption": "Cusco"
           }
         ]
@@ -582,8 +582,8 @@
         "priceKicker": "Preis je nach Reisedaten",
         "kw": "lima häppchen essen ballestas weingut pisco huacachina cusco heiliges tal machu picchu humantay lagune regenbogenberg vinicunca kochkurs markt",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg"
+          "/assets/journeys/machu-picchu-nubes.jpg",
+          "/assets/journeys/laguna-humantay.jpg"
         ]
       },
       "inicio": {
@@ -593,7 +593,7 @@
         "ph": "Foto — Peru",
         "why": "Für alle, die gutes Essen und Bergwanderungen lieben: von Limas Häppchen bis zur Humantay-Lagune, mit Machu Picchu dazwischen.",
         "moment": "An der Humantay-Lagune ankommen, türkis am Fuß der Schneegipfel, und still werden.",
-        "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg"
+        "img": "/assets/journeys/machu-picchu-nubes.jpg"
       }
     }
   ],

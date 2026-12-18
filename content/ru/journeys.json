@@ -48,7 +48,7 @@
         "priceNote": "Travel Advisor пришлёт её в течение 48 часов",
         "altLabel": "Максимальная высота",
         "region": "Лима · Ика · Арекипа · Титикака · Куско · Амазония",
-        "card": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+        "card": "/assets/journeys/huacachina-picnic-desierto.jpg",
         "why": "Для тех, кто хочет понять Перу целиком: пустыня, Анды, озеро Титикака и сельва — в одном путешествии.",
         "moment": "Ваша первая ночь в сельве Тамбопаты: вы слушаете лес после того, как пересекли всё Перу.",
         "mp": null,
@@ -138,22 +138,22 @@
             "body": "Последнее утро в сельве, возвращение на лодке в Пуэрто-Мальдонадо и помощь с вашим отъездом."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+        "momentImg": "/assets/journeys/tambopata-atardecer-rio.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+            "img": "/assets/journeys/huacachina-picnic-desierto.jpg",
             "caption": "Уакачина · пикник на закате"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_2400-scaled-r4pe9lu4wxs4ybz0uephpksidc3o1g0lffomjidhmw.jpg",
+            "img": "/assets/journeys/maras-salineras.jpg",
             "caption": "Марас · Священная долина"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "img": "/assets/journeys/machu-picchu-amanecer.jpg",
             "caption": "Мачу-Пикчу"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+            "img": "/assets/journeys/tambopata-atardecer-rio.jpg",
             "caption": "Тамбопата · сельва"
           }
         ]
@@ -205,8 +205,8 @@
         "priceKicker": "Цена зависит от дат",
         "kw": "бальестас уакачина арекипа колка кондор титикака урос амантани такиле куско мачу-пикчу радужная гора виникунка тамбопата сельва джунгли амазония ballestas huacachina arequipa colca titicaca cusco machu picchu vinicunca",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg"
+          "/assets/journeys/huacachina-picnic-desierto.jpg",
+          "/assets/journeys/tambopata-atardecer-rio.jpg"
         ]
       },
       "inicio": {
@@ -216,7 +216,7 @@
         "ph": "Фото — Уакачина",
         "why": "Для тех, кто хочет понять Перу целиком: пустыня, Анды, озеро Титикака и сельва — в одном путешествии.",
         "moment": "Ваша первая ночь в сельве Тамбопаты: вы слушаете лес после того, как пересекли всё Перу.",
-        "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg"
+        "img": "/assets/journeys/huacachina-picnic-desierto.jpg"
       }
     },
     {
@@ -264,7 +264,7 @@
         "priceNote": "Travel Advisor пришлёт её в течение 48 часов",
         "altLabel": "Максимальная высота",
         "region": "Лима · Ика · Куско · Мачу-Пикчу · Амазония",
-        "card": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+        "card": "/assets/journeys/tambopata-puente-dosel.jpg",
         "why": "Для тех, у кого десять дней и кто не хочет выбирать между Мачу-Пикчу и Амазонией: здесь будет и то и другое.",
         "moment": "Ваша первая ночь в лодже под звуки сельвы.",
         "mp": null,
@@ -330,26 +330,26 @@
             "body": "Последнее утро в сельве, возвращение на лодке в Пуэрто-Мальдонадо и помощь с вашим отъездом."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg",
+        "momentImg": "/assets/journeys/tambopata-lodge-aereo.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_8024-scaled-rof6spxtm9d8zssztwiwrrbu97w0gqz31pwle4nf60.jpg",
+            "img": "/assets/journeys/huacachina-picnic-atardecer.jpg",
             "caption": "Уакачина · пикник на закате"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/2A4F0E76-D246-4A02-8BFC-AA83373A5BCF-1-scaled-qwyqogdjk48v5nu25vypga2p7v5lbsk2chr1ko1214.jpg",
+            "img": "/assets/journeys/cusco-plaza-armas.jpg",
             "caption": "Куско"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "img": "/assets/journeys/machu-picchu-ciudadela.jpg",
             "caption": "Мачу-Пикчу"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-Copia-de-Copia-de-Copia-de-Copia-de-Montana-de-colores-1-scaled-r4pffaye3cv1zlekcxkotjzn1okui2jxhtj1yejrm0.jpg",
+            "img": "/assets/journeys/vinicunca-alpacas.jpg",
             "caption": "Виникунка"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+            "img": "/assets/journeys/tambopata-puente-dosel.jpg",
             "caption": "Тамбопата · сельва"
           }
         ]
@@ -399,8 +399,8 @@
         "priceKicker": "Цена зависит от дат",
         "kw": "лима закуски кухня бальестас винодельня писко уакачина куско священная долина марас морай мачу-пикчу радужная гора виникунка тамбопата сельва джунгли амазония lima pisco huacachina cusco machu picchu vinicunca",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg"
+          "/assets/journeys/tambopata-puente-dosel.jpg",
+          "/assets/journeys/tambopata-lodge-aereo.jpg"
         ]
       },
       "inicio": {
@@ -410,7 +410,7 @@
         "ph": "Фото — Сельва Тамбопаты",
         "why": "Для тех, у кого десять дней и кто не хочет выбирать между Мачу-Пикчу и Амазонией: здесь будет и то и другое.",
         "moment": "Ваша первая ночь в лодже под звуки сельвы.",
-        "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg"
+        "img": "/assets/journeys/tambopata-puente-dosel.jpg"
       }
     },
     {
@@ -458,7 +458,7 @@
         "priceNote": "Travel Advisor пришлёт её в течение 48 часов",
         "altLabel": "Максимальная высота",
         "region": "Лима · Ика · Куско · Мачу-Пикчу",
-        "card": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
+        "card": "/assets/journeys/machu-picchu-nubes.jpg",
         "why": "Для тех, кто любит вкусно поесть и гулять в горах: от закусок Лимы до лагуны Умантай, а между ними — Мачу-Пикчу.",
         "moment": "Дойти до лагуны Умантай, бирюзовой у подножия снежных вершин, и замолчать.",
         "mp": null,
@@ -518,22 +518,22 @@
             "body": "Поход на Виникунку, Радужную гору, выше 5000 м: её полосы — это минералы в породе. Затем трансфер в аэропорт Куско к вашему вылету."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+        "momentImg": "/assets/journeys/laguna-humantay.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/oasis-huacachina-scaled.jpg",
+            "img": "/assets/journeys/huacachina-oasis.jpg",
             "caption": "Уакачина · оазис"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2025/09/IMG_2205-scaled.jpg",
+            "img": "/assets/journeys/machu-picchu-panoramica.jpg",
             "caption": "Мачу-Пикчу"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+            "img": "/assets/journeys/laguna-humantay.jpg",
             "caption": "Лагуна Умантай"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_30319-scaled.jpg",
+            "img": "/assets/journeys/cusco-tejados.jpg",
             "caption": "Куско"
           }
         ]
@@ -582,8 +582,8 @@
         "priceKicker": "Цена зависит от дат",
         "kw": "лима закуски кухня бальестас винодельня писко уакачина куско священная долина мачу-пикчу умантай лагуна радужная гора виникунка кулинарный урок рынок lima pisco cusco machu picchu humantay vinicunca",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg"
+          "/assets/journeys/machu-picchu-nubes.jpg",
+          "/assets/journeys/laguna-humantay.jpg"
         ]
       },
       "inicio": {
@@ -593,7 +593,7 @@
         "ph": "Фото — Перу",
         "why": "Для тех, кто любит вкусно поесть и гулять в горах: от закусок Лимы до лагуны Умантай, а между ними — Мачу-Пикчу.",
         "moment": "Дойти до лагуны Умантай, бирюзовой у подножия снежных вершин, и замолчать.",
-        "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg"
+        "img": "/assets/journeys/machu-picchu-nubes.jpg"
       }
     }
   ],

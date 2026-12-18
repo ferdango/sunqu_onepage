@@ -48,7 +48,7 @@
         "priceNote": "seu Travel Advisor envia em menos de 48 horas",
         "altLabel": "Altitude máxima",
         "region": "Lima · Ica · Arequipa · Titicaca · Cusco · Amazônia",
-        "card": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+        "card": "/assets/journeys/huacachina-picnic-desierto.jpg",
         "why": "Para quem quer entender o Peru inteiro: o deserto, os Andes, o lago Titicaca e a selva, em uma só viagem.",
         "moment": "Sua primeira noite na selva de Tambopata, ouvindo a floresta depois de cruzar todo o Peru.",
         "mp": null,
@@ -138,22 +138,22 @@
             "body": "Última manhã na selva, retorno de barco a Puerto Maldonado e assistência para a sua partida."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+        "momentImg": "/assets/journeys/tambopata-atardecer-rio.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
+            "img": "/assets/journeys/huacachina-picnic-desierto.jpg",
             "caption": "Huacachina · piquenique ao pôr do sol"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_2400-scaled-r4pe9lu4wxs4ybz0uephpksidc3o1g0lffomjidhmw.jpg",
+            "img": "/assets/journeys/maras-salineras.jpg",
             "caption": "Maras · Vale Sagrado"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "img": "/assets/journeys/machu-picchu-amanecer.jpg",
             "caption": "Machu Picchu"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg",
+            "img": "/assets/journeys/tambopata-atardecer-rio.jpg",
             "caption": "Tambopata · a selva"
           }
         ]
@@ -205,8 +205,8 @@
         "priceKicker": "Preço de acordo com suas datas",
         "kw": "ballestas huacachina arequipa colca condor titicaca uros amantani taquile cusco machu picchu vinicunca montanha colorida tambopata selva amazonia amazônia",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/2026/04/jungle-1-scaled-1.jpg"
+          "/assets/journeys/huacachina-picnic-desierto.jpg",
+          "/assets/journeys/tambopata-atardecer-rio.jpg"
         ]
       },
       "inicio": {
@@ -216,7 +216,7 @@
         "ph": "Foto — Huacachina",
         "why": "Para quem quer entender o Peru inteiro: o deserto, os Andes, o lago Titicaca e a selva, em uma só viagem.",
         "moment": "Sua primeira noite na selva de Tambopata, ouvindo a floresta depois de cruzar todo o Peru.",
-        "img": "https://limaexperience.com/wp-content/uploads/2026/04/picnic-scaled.jpg"
+        "img": "/assets/journeys/huacachina-picnic-desierto.jpg"
       }
     },
     {
@@ -264,7 +264,7 @@
         "priceNote": "seu Travel Advisor envia em menos de 48 horas",
         "altLabel": "Altitude máxima",
         "region": "Lima · Ica · Cusco · Machu Picchu · Amazônia",
-        "card": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+        "card": "/assets/journeys/tambopata-puente-dosel.jpg",
         "why": "Para quem tem dez dias e não quer escolher entre Machu Picchu e a Amazônia: aqui você vive as duas.",
         "moment": "Sua primeira noite no lodge, ouvindo a selva.",
         "mp": null,
@@ -330,26 +330,26 @@
             "body": "Última manhã na selva, retorno de barco a Puerto Maldonado e assistência para a sua partida."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg",
+        "momentImg": "/assets/journeys/tambopata-lodge-aereo.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_8024-scaled-rof6spxtm9d8zssztwiwrrbu97w0gqz31pwle4nf60.jpg",
+            "img": "/assets/journeys/huacachina-picnic-atardecer.jpg",
             "caption": "Huacachina · piquenique ao pôr do sol"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/2A4F0E76-D246-4A02-8BFC-AA83373A5BCF-1-scaled-qwyqogdjk48v5nu25vypga2p7v5lbsk2chr1ko1214.jpg",
+            "img": "/assets/journeys/cusco-plaza-armas.jpg",
             "caption": "Cusco"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/IMG_3421-scaled-rch2oirtpi6q3ad5zzwysbnabij3eenw4aonc6zx54.jpg",
+            "img": "/assets/journeys/machu-picchu-ciudadela.jpg",
             "caption": "Machu Picchu"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-Copia-de-Copia-de-Copia-de-Copia-de-Montana-de-colores-1-scaled-r4pffaye3cv1zlekcxkotjzn1okui2jxhtj1yejrm0.jpg",
+            "img": "/assets/journeys/vinicunca-alpacas.jpg",
             "caption": "Vinicunca"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
+            "img": "/assets/journeys/tambopata-puente-dosel.jpg",
             "caption": "Tambopata · a selva"
           }
         ]
@@ -399,8 +399,8 @@
         "priceKicker": "Preço de acordo com suas datas",
         "kw": "lima petiscos ballestas vinhedo pisco huacachina cusco vale sagrado maras moray machu picchu vinicunca montanha colorida tambopata selva amazonia amazônia",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Copia-de-jungle1-scaled-qwyqoffpda7ku1vfbdk2vsb8mha843gc0d3k3e2g7c.jpg"
+          "/assets/journeys/tambopata-puente-dosel.jpg",
+          "/assets/journeys/tambopata-lodge-aereo.jpg"
         ]
       },
       "inicio": {
@@ -410,7 +410,7 @@
         "ph": "Foto — Selva de Tambopata",
         "why": "Para quem tem dez dias e não quer escolher entre Machu Picchu e a Amazônia: aqui você vive as duas.",
         "moment": "Sua primeira noite no lodge, ouvindo a selva.",
-        "img": "https://limaexperience.com/wp-content/uploads/2024/10/Copia-de-jungle-scaled.jpg"
+        "img": "/assets/journeys/tambopata-puente-dosel.jpg"
       }
     },
     {
@@ -458,7 +458,7 @@
         "priceNote": "seu Travel Advisor envia em menos de 48 horas",
         "altLabel": "Altitude máxima",
         "region": "Lima · Ica · Cusco · Machu Picchu",
-        "card": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
+        "card": "/assets/journeys/machu-picchu-nubes.jpg",
         "why": "Para quem ama comer bem e caminhar entre montanhas: dos petiscos de Lima à lagoa Humantay, com Machu Picchu no meio do caminho.",
         "moment": "Chegar à lagoa Humantay, turquesa ao pé das montanhas nevadas, e ficar em silêncio.",
         "mp": null,
@@ -518,22 +518,22 @@
             "body": "Caminhada até Vinicunca, a Montanha Colorida, a mais de 5.000 m: suas faixas vêm dos minerais da terra. Depois, traslado ao aeroporto de Cusco para a sua partida."
           }
         ],
-        "momentImg": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+        "momentImg": "/assets/journeys/laguna-humantay.jpg",
         "slides": [
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2026/04/oasis-huacachina-scaled.jpg",
+            "img": "/assets/journeys/huacachina-oasis.jpg",
             "caption": "Huacachina · o oásis"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2025/09/IMG_2205-scaled.jpg",
+            "img": "/assets/journeys/machu-picchu-panoramica.jpg",
             "caption": "Machu Picchu"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg",
+            "img": "/assets/journeys/laguna-humantay.jpg",
             "caption": "Lagoa Humantay"
           },
           {
-            "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_30319-scaled.jpg",
+            "img": "/assets/journeys/cusco-tejados.jpg",
             "caption": "Cusco"
           }
         ]
@@ -582,8 +582,8 @@
         "priceKicker": "Preço de acordo com suas datas",
         "kw": "lima petiscos ballestas vinhedo pisco huacachina cusco vale sagrado machu picchu humantay lagoa vinicunca montanha colorida aula de culinária mercado",
         "imagenes": [
-          "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg",
-          "https://limaexperience.com/wp-content/uploads/elementor/thumbs/Humantay-scaled-r4pe8m49p8f8p5ewmz9o2tszsozpwy2smiw6azug7c.jpg"
+          "/assets/journeys/machu-picchu-nubes.jpg",
+          "/assets/journeys/laguna-humantay.jpg"
         ]
       },
       "inicio": {
@@ -593,7 +593,7 @@
         "ph": "Foto — Peru",
         "why": "Para quem ama comer bem e caminhar entre montanhas: dos petiscos de Lima à lagoa Humantay, com Machu Picchu no meio do caminho.",
         "moment": "Chegar à lagoa Humantay, turquesa ao pé das montanhas nevadas, e ficar em silêncio.",
-        "img": "https://limaexperience.com/wp-content/uploads/2025/11/IMG_22399-scaled.jpg"
+        "img": "/assets/journeys/machu-picchu-nubes.jpg"
       }
     }
   ],
