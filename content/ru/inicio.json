@@ -2,19 +2,19 @@
   "_info": "Colecciones de la portada (index.html). Los journeys, anfitriones y artículos del Diario salen de sus propios archivos. En WordPress: Sunqu › Inicio.",
   "heroSlides": [
     {
-      "img": "1590835192370-3941b97e93fd",
+      "img": "/assets/home/machu-picchu-llama.jpg",
       "caption": "Мачу-Пикчу · цитадель XV века"
     },
     {
-      "img": "1620417396507-9a57523d16a6",
+      "img": "/assets/home/titicaca-islas-uros.jpg",
       "caption": "Озеро Титикака · плавучие острова из тоторы"
     },
     {
-      "img": "1535399831218-d5bd36d1a6b3",
+      "img": "/assets/home/ceviche.jpg",
       "caption": "Лима · севиче, наследие ЮНЕСКО"
     },
     {
-      "img": "1779231913794-ff973fe40adf",
+      "img": "/assets/home/condor-colca.jpg",
       "caption": "Андский кондор · размах крыльев до трёх метров"
     }
   ],
@@ -27,7 +27,7 @@
       "title": "Немного, но тщательно выбрано",
       "q": "Мы не заполняем ваш день экскурсиями. Мы выбираем то, что действительно стоит вашего времени.",
       "icon": "/assets/diamond-orange.png",
-      "photo": "1567597243073-2d274aabecec"
+      "photo": "/assets/home/winay-wayna.jpg"
     },
     {
       "bg": "#83b300",
@@ -37,7 +37,7 @@
       "title": "Рассказываем историю",
       "q": "За каждым камнем, каждым блюдом и каждой тканью стоит история. Мы её расскажем.",
       "icon": "/assets/diamond-yellow.png",
-      "photo": "1640525040855-52d40e5f6372"
+      "photo": "/assets/home/cusco-muro-inca.jpg"
     },
     {
       "bg": "#f4a700",
@@ -47,7 +47,7 @@
       "title": "Знакомим с людьми",
       "q": "За каждым впечатлением стоит человек с именем.",
       "icon": "/assets/diamond-teal.png",
-      "photo": "1566793772361-1d5d9cefbd12"
+      "photo": "/assets/home/taquile-mujeres.jpg"
     },
     {
       "bg": "#df5f0c",
@@ -57,7 +57,7 @@
       "title": "Участвуете, а не только смотрите",
       "q": "Вы пробуете, спрашиваете, участвуете. Проживаете всё своими руками, а не из окна автобуса.",
       "icon": "/assets/diamond-lime.png",
-      "photo": "1578314874366-1975eac6e32a"
+      "photo": "/assets/home/manos-tejiendo.jpg"
     },
     {
       "bg": "#736d47",
@@ -67,7 +67,7 @@
       "title": "Создаём для вас",
       "q": "Ваш темп, ваши вкусы и ваши даты. Каждое путешествие подстраивается под вас.",
       "icon": "/assets/diamond-olive.png",
-      "photo": "1499591934245-40b55745b905"
+      "photo": "/assets/home/inti-punku.jpg"
     },
     {
       "bg": "#48725E",
@@ -77,35 +77,35 @@
       "title": "До, во время и после",
       "q": "Мы рядом с того момента, как вы мечтаете о поездке, до вашего возвращения домой.",
       "icon": "/assets/diamond-teal.png",
-      "photo": "1666067722589-97df1969b51a"
+      "photo": "/assets/home/tren-machu-picchu.jpg"
     }
   ],
   "formas": [
     {
       "title": "Sunqu Journeys",
       "sub": "Путешествия на 9–14 дней по побережью, Андам и сельве",
-      "img": "1645740718142-4611e21c6dee",
+      "img": "/assets/home/valle-sagrado.jpg",
       "href": "descubre.html",
       "cta": "Смотреть journeys"
     },
     {
       "title": "Sunqu Private",
       "sub": "Ваше путешествие, созданное под вас",
-      "img": "1526697675318-89790adec369",
+      "img": "/assets/home/machu-picchu-pareja.jpg",
       "href": "#contacto",
       "cta": "Спланировать поездку"
     },
     {
       "title": "Sunqu Collective",
       "sub": "Ткачихи, повара, гиды и семьи, которые вас принимают",
-      "img": "1730424508745-29ea708ae698",
+      "img": "/assets/home/tejedor-taquile.jpg",
       "href": "#conecta",
       "cta": "Познакомиться с местными гидами"
     },
     {
       "title": "Sunqu Marketplace",
       "sub": "Сувениры с именем и фамилией",
-      "img": "1780762983589-fe57c675c0f7",
+      "img": "/assets/home/chinchero-textiles.jpg",
       "href": "recuerda.html#tienda",
       "cta": "В магазин"
     }
@@ -309,7 +309,7 @@
       "title": "Всё готово до вылета",
       "body": "История мест, которые вы увидите, ваши первые слова на кечуа и те, кто будет вас принимать.",
       "img": "/assets/pattern-pair.png",
-      "photo": "1516546453174-5e1098a4b4af"
+      "photo": "/assets/home/ollantaytambo.jpg"
     },
     {
       "bg": "#83b300",
@@ -318,7 +318,7 @@
       "title": "Всегда рядом",
       "body": "Travel Advisor, который заботится о вас, программа с учётом высоты и маршрут, который подстраивается под ваше самочувствие.",
       "img": "/assets/pattern-flower.png",
-      "photo": "1593460915132-fcb729cc4597"
+      "photo": "/assets/home/camino-inca.jpg"
     },
     {
       "bg": "#f4a700",
@@ -327,7 +327,7 @@
       "title": "Ваш дневник путешествия",
       "body": "То, что вы прожили, и имена тех, кто сделал это возможным, — чтобы дружба продолжалась.",
       "img": "/assets/pattern-steps.png",
-      "photo": "1568805778734-f0a5a77d7272"
+      "photo": "/assets/home/titicaca-atardecer.jpg"
     }
   ],
   "palabras": [

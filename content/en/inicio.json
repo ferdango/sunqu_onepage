@@ -2,19 +2,19 @@
   "_info": "Colecciones de la portada (index.html). Los journeys, anfitriones y artículos del Diario salen de sus propios archivos. En WordPress: Sunqu › Inicio.",
   "heroSlides": [
     {
-      "img": "1590835192370-3941b97e93fd",
+      "img": "/assets/home/machu-picchu-llama.jpg",
       "caption": "Machu Picchu · a 15th-century citadel"
     },
     {
-      "img": "1620417396507-9a57523d16a6",
+      "img": "/assets/home/titicaca-islas-uros.jpg",
       "caption": "Lake Titicaca · floating islands made of totora reeds"
     },
     {
-      "img": "1535399831218-d5bd36d1a6b3",
+      "img": "/assets/home/ceviche.jpg",
       "caption": "Lima · ceviche, UNESCO heritage"
     },
     {
-      "img": "1779231913794-ff973fe40adf",
+      "img": "/assets/home/condor-colca.jpg",
       "caption": "The Andean condor · a wingspan of up to three meters"
     }
   ],
@@ -27,7 +27,7 @@
       "title": "Few things, well chosen",
       "q": "We don't pack your day with visits. We choose what is truly worth your time.",
       "icon": "/assets/diamond-orange.png",
-      "photo": "1567597243073-2d274aabecec"
+      "photo": "/assets/home/winay-wayna.jpg"
     },
     {
       "bg": "#83b300",
@@ -37,7 +37,7 @@
       "title": "We tell you the story",
       "q": "Behind every stone, every dish and every weave there's a story. We tell it to you.",
       "icon": "/assets/diamond-yellow.png",
-      "photo": "1640525040855-52d40e5f6372"
+      "photo": "/assets/home/cusco-muro-inca.jpg"
     },
     {
       "bg": "#f4a700",
@@ -47,7 +47,7 @@
       "title": "We introduce you to its people",
       "q": "Behind every experience there's a person with a name.",
       "icon": "/assets/diamond-teal.png",
-      "photo": "1566793772361-1d5d9cefbd12"
+      "photo": "/assets/home/taquile-mujeres.jpg"
     },
     {
       "bg": "#df5f0c",
@@ -57,7 +57,7 @@
       "title": "You take part, you don't just watch",
       "q": "You taste, you ask, you take part. You live it with your own hands, not through a bus window.",
       "icon": "/assets/diamond-lime.png",
-      "photo": "1578314874366-1975eac6e32a"
+      "photo": "/assets/home/manos-tejiendo.jpg"
     },
     {
       "bg": "#736d47",
@@ -67,7 +67,7 @@
       "title": "We build it for you",
       "q": "Your pace, your tastes and your dates. Every trip adapts to you.",
       "icon": "/assets/diamond-olive.png",
-      "photo": "1499591934245-40b55745b905"
+      "photo": "/assets/home/inti-punku.jpg"
     },
     {
       "bg": "#48725E",
@@ -77,35 +77,35 @@
       "title": "Before, during and after",
       "q": "We're with you from the moment you dream of the trip until you're back home.",
       "icon": "/assets/diamond-teal.png",
-      "photo": "1666067722589-97df1969b51a"
+      "photo": "/assets/home/tren-machu-picchu.jpg"
     }
   ],
   "formas": [
     {
       "title": "Sunqu Journeys",
       "sub": "Trips of 9 to 14 days across the coast, the Andes and the jungle",
-      "img": "1645740718142-4611e21c6dee",
+      "img": "/assets/home/valle-sagrado.jpg",
       "href": "descubre.html",
       "cta": "See the journeys"
     },
     {
       "title": "Sunqu Private",
       "sub": "Your trip, designed around you",
-      "img": "1526697675318-89790adec369",
+      "img": "/assets/home/machu-picchu-pareja.jpg",
       "href": "#contacto",
       "cta": "Design my trip"
     },
     {
       "title": "Sunqu Collective",
       "sub": "The weavers, cooks, guides and families who welcome you",
-      "img": "1730424508745-29ea708ae698",
+      "img": "/assets/home/tejedor-taquile.jpg",
       "href": "#conecta",
       "cta": "Meet the local guides"
     },
     {
       "title": "Sunqu Marketplace",
       "sub": "Keepsakes with a first and last name",
-      "img": "1780762983589-fe57c675c0f7",
+      "img": "/assets/home/chinchero-textiles.jpg",
       "href": "recuerda.html#tienda",
       "cta": "Go to the shop"
     }
@@ -309,7 +309,7 @@
       "title": "All set before you fly",
       "body": "The story of the places you're going to see, your first words in Quechua and who is going to welcome you.",
       "img": "/assets/pattern-pair.png",
-      "photo": "1516546453174-5e1098a4b4af"
+      "photo": "/assets/home/ollantaytambo.jpg"
     },
     {
       "bg": "#83b300",
@@ -318,7 +318,7 @@
       "title": "Always by your side",
       "body": "A Travel Advisor looking out for you, a plan designed for the altitude and an itinerary that adapts to how you feel.",
       "img": "/assets/pattern-flower.png",
-      "photo": "1593460915132-fcb729cc4597"
+      "photo": "/assets/home/camino-inca.jpg"
     },
     {
       "bg": "#f4a700",
@@ -327,7 +327,7 @@
       "title": "Your travel journal",
       "body": "What you lived and the names of those who made it possible, so the friendship stays alive.",
       "img": "/assets/pattern-steps.png",
-      "photo": "1568805778734-f0a5a77d7272"
+      "photo": "/assets/home/titicaca-atardecer.jpg"
     }
   ],
   "palabras": [

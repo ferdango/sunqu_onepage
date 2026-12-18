@@ -2,19 +2,19 @@
   "_info": "Colecciones de la portada (index.html). Los journeys, anfitriones y artículos del Diario salen de sus propios archivos. En WordPress: Sunqu › Inicio.",
   "heroSlides": [
     {
-      "img": "1590835192370-3941b97e93fd",
+      "img": "/assets/home/machu-picchu-llama.jpg",
       "caption": "Machu Picchu · eine Zitadelle aus dem 15. Jahrhundert"
     },
     {
-      "img": "1620417396507-9a57523d16a6",
+      "img": "/assets/home/titicaca-islas-uros.jpg",
       "caption": "Titicacasee · schwimmende Inseln aus Totora-Schilf"
     },
     {
-      "img": "1535399831218-d5bd36d1a6b3",
+      "img": "/assets/home/ceviche.jpg",
       "caption": "Lima · Ceviche, UNESCO-Kulturerbe"
     },
     {
-      "img": "1779231913794-ff973fe40adf",
+      "img": "/assets/home/condor-colca.jpg",
       "caption": "Der Andenkondor · bis zu drei Meter Spannweite"
     }
   ],
@@ -27,7 +27,7 @@
       "title": "Wenig, aber gut gewählt",
       "q": "Wir packen deinen Tag nicht mit Besichtigungen voll. Wir wählen aus, was deine Zeit wirklich wert ist.",
       "icon": "/assets/diamond-orange.png",
-      "photo": "1567597243073-2d274aabecec"
+      "photo": "/assets/home/winay-wayna.jpg"
     },
     {
       "bg": "#83b300",
@@ -37,7 +37,7 @@
       "title": "Wir erzählen dir die Geschichte",
       "q": "Hinter jedem Stein, jedem Gericht und jedem Gewebe steckt eine Geschichte. Wir erzählen sie dir.",
       "icon": "/assets/diamond-yellow.png",
-      "photo": "1640525040855-52d40e5f6372"
+      "photo": "/assets/home/cusco-muro-inca.jpg"
     },
     {
       "bg": "#f4a700",
@@ -47,7 +47,7 @@
       "title": "Wir stellen dir seine Menschen vor",
       "q": "Hinter jedem Erlebnis steht ein Mensch mit Namen.",
       "icon": "/assets/diamond-teal.png",
-      "photo": "1566793772361-1d5d9cefbd12"
+      "photo": "/assets/home/taquile-mujeres.jpg"
     },
     {
       "bg": "#df5f0c",
@@ -57,7 +57,7 @@
       "title": "Du machst mit, statt nur zuzusehen",
       "q": "Du probierst, du fragst, du machst mit. Du erlebst es mit deinen eigenen Händen, nicht durch das Busfenster.",
       "icon": "/assets/diamond-lime.png",
-      "photo": "1578314874366-1975eac6e32a"
+      "photo": "/assets/home/manos-tejiendo.jpg"
     },
     {
       "bg": "#736d47",
@@ -67,7 +67,7 @@
       "title": "Wir bauen es für dich",
       "q": "Dein Tempo, deine Vorlieben und deine Daten. Jede Reise passt sich dir an.",
       "icon": "/assets/diamond-olive.png",
-      "photo": "1499591934245-40b55745b905"
+      "photo": "/assets/home/inti-punku.jpg"
     },
     {
       "bg": "#48725E",
@@ -77,35 +77,35 @@
       "title": "Vorher, währenddessen und danach",
       "q": "Wir sind für dich da, vom ersten Reisetraum bis zu deiner Rückkehr nach Hause.",
       "icon": "/assets/diamond-teal.png",
-      "photo": "1666067722589-97df1969b51a"
+      "photo": "/assets/home/tren-machu-picchu.jpg"
     }
   ],
   "formas": [
     {
       "title": "Sunqu Journeys",
       "sub": "Reisen von 9 bis 14 Tagen an die Küste, in die Anden und in den Regenwald",
-      "img": "1645740718142-4611e21c6dee",
+      "img": "/assets/home/valle-sagrado.jpg",
       "href": "descubre.html",
       "cta": "Die Journeys ansehen"
     },
     {
       "title": "Sunqu Private",
       "sub": "Deine Reise, nach Maß geplant",
-      "img": "1526697675318-89790adec369",
+      "img": "/assets/home/machu-picchu-pareja.jpg",
       "href": "#contacto",
       "cta": "Meine Reise planen"
     },
     {
       "title": "Sunqu Collective",
       "sub": "Die Weberinnen, Köchinnen, Guides und Familien, die dich empfangen",
-      "img": "1730424508745-29ea708ae698",
+      "img": "/assets/home/tejedor-taquile.jpg",
       "href": "#conecta",
       "cta": "Die lokalen Guides kennenlernen"
     },
     {
       "title": "Sunqu Marketplace",
       "sub": "Andenken mit Vor- und Nachnamen",
-      "img": "1780762983589-fe57c675c0f7",
+      "img": "/assets/home/chinchero-textiles.jpg",
       "href": "recuerda.html#tienda",
       "cta": "Zum Shop"
     }
@@ -309,7 +309,7 @@
       "title": "Alles bereit vor dem Abflug",
       "body": "Die Geschichte der Orte, die du kennenlernen wirst, deine ersten Wörter auf Quechua und wer dich empfangen wird.",
       "img": "/assets/pattern-pair.png",
-      "photo": "1516546453174-5e1098a4b4af"
+      "photo": "/assets/home/ollantaytambo.jpg"
     },
     {
       "bg": "#83b300",
@@ -318,7 +318,7 @@
       "title": "Immer begleitet",
       "body": "Ein Travel Advisor, der für dich da ist, ein Plan, der auf die Höhe abgestimmt ist, und ein Reiseverlauf, der sich deinem Befinden anpasst.",
       "img": "/assets/pattern-flower.png",
-      "photo": "1593460915132-fcb729cc4597"
+      "photo": "/assets/home/camino-inca.jpg"
     },
     {
       "bg": "#f4a700",
@@ -327,7 +327,7 @@
       "title": "Dein Reisetagebuch",
       "body": "Was du erlebt hast und die Namen derer, die es möglich gemacht haben, damit die Freundschaft lebendig bleibt.",
       "img": "/assets/pattern-steps.png",
-      "photo": "1568805778734-f0a5a77d7272"
+      "photo": "/assets/home/titicaca-atardecer.jpg"
     }
   ],
   "palabras": [
