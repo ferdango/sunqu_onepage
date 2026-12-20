@@ -1,0 +1,53 @@
+# Publica sunqujourneys.com en GitHub Pages con SOLO los archivos públicos de la web.
+# El código interno (server/, wordpress/, tools/, docs/, i18n/, README…) queda en el repositorio pero no se sirve.
+# Si agregas una carpeta nueva que la web necesita, súmala a la lista PUBLICO.
+name: Publicar web
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Copiar solo lo público a _site
+        run: |
+          set -eu
+          PUBLICO="assets content css fonts js vendor en fr de it ru pt .well-known support.js sitemap.xml robots.txt CNAME"
+          mkdir _site
+          for p in $PUBLICO; do cp -R "$p" _site/; done
+          for f in *.html; do
+            case "$f" in *.dc.html) continue ;; esac
+            cp "$f" _site/
+          done
+          echo "Archivos publicados: $(find _site -type f | wc -l)"
+          # Freno de seguridad: nada interno ni secreto debe colarse
+          if find _site \( -name '*.php' -o -name '.env*' -o -name '*.sql' -o -name '*.key' -o -name '*.pem' -o -name '.htaccess' -o -name 'docker-compose.yml' \) | grep .; then
+            echo "Hay archivos internos en _site" >&2; exit 1
+          fi
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+          include-hidden-files: true
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
