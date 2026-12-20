@@ -18,3 +18,17 @@ window.SUNQU_CMS = {
   api: '',
   gtm: 'GTM-P64T6BPH',
 };
+
+/*
+ * Anti-clickjacking: ninguna otra web puede mostrar Sunqu dentro de un marco (iframe) para engañar con clics falsos.
+ * GitHub Pages no permite la cabecera X-Frame-Options, así que se hace aquí: si el marco es de otro dominio,
+ * se intenta abrir la página fuera del marco y, si el navegador no lo permite, se oculta.
+ */
+(function () {
+  if (window.top === window.self || /\.dc\.html$/.test(location.pathname) || location.protocol === 'file:') return;
+  var mismoSitio = false;
+  try { mismoSitio = window.top.location.hostname === location.hostname; } catch (e) {}
+  if (mismoSitio) return;
+  document.documentElement.style.display = 'none';
+  try { window.top.location.replace(location.href); } catch (e) {}
+})();

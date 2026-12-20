@@ -564,6 +564,11 @@
       console.error('[sunqu] el contenido no tiene el formato esperado para «' + PAGE + '»:', e);
       return;
     }
+    // React sale de vendor/ (copia idéntica a la de unpkg, ver vendor/VERSIONS.json): la web no depende de un CDN ajeno.
+    window.__resources = window.__resources || {
+      'https://unpkg.com/react@18.3.1/umd/react.production.min.js': BASE + 'vendor/react.production.min.js',
+      'https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js': BASE + 'vendor/react-dom.production.min.js',
+    };
     var s = document.createElement('script');
     s.src = BASE + 'support.js' + (CFG.v ? '?v=' + CFG.v : '');
     document.head.appendChild(s);

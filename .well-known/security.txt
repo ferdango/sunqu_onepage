@@ -1,0 +1,6 @@
+# Si encontraste una vulnerabilidad en sunqujourneys.com, escríbenos antes de publicarla.
+# If you found a security issue on sunqujourneys.com, please tell us before disclosing it.
+Contact: mailto:sunqujourneys@gmail.com
+Expires: 2027-12-20T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://sunqujourneys.com/.well-known/security.txt
