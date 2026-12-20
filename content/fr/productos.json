@@ -43,7 +43,7 @@
       "img": "/assets/merch/gorra.jpg",
       "desc": "Grise, avec le symbole de Sunqu brodé sur le devant.",
       "sizes": [],
-      "tag": "Taille unique",
+      "tag": "Vêtements",
       "pos": "center 35%"
     },
     {
@@ -81,7 +81,7 @@
       "img": "/assets/merch/llaveros.jpg",
       "desc": "Métal émaillé, en blanc et vert citron.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Accessoire",
       "pos": "center"
     },
     {
@@ -92,7 +92,7 @@
       "img": "/assets/merch/pines.jpg",
       "desc": "Les symboles de Sunqu, pour votre sac à dos ou votre veste.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Accessoire",
       "pos": "center"
     },
     {

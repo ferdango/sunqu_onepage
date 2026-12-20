@@ -104,10 +104,6 @@
       "label": "Expériences d'une journée"
     },
     {
-      "slug": "escapada",
-      "label": "Escapades · 3–4 jours"
-    },
-    {
       "slug": "journey",
       "label": "Journeys · 9–14 jours"
     }

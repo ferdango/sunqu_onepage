@@ -43,7 +43,7 @@
       "img": "assets/merch/gorra.jpg",
       "desc": "Gris, con el símbolo de Sunqu bordado al frente.",
       "sizes": [],
-      "tag": "Talla única",
+      "tag": "Ropa",
       "pos": "center 35%"
     },
     {
@@ -81,7 +81,7 @@
       "img": "assets/merch/llaveros.jpg",
       "desc": "Metal esmaltado, en blanco y lima.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Accesorio",
       "pos": "center"
     },
     {
@@ -92,7 +92,7 @@
       "img": "assets/merch/pines.jpg",
       "desc": "Los símbolos de Sunqu, para tu mochila o tu casaca.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Accesorio",
       "pos": "center"
     },
     {

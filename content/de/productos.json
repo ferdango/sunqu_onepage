@@ -43,7 +43,7 @@
       "img": "/assets/merch/gorra.jpg",
       "desc": "Grau, mit dem Sunqu-Symbol vorne aufgestickt.",
       "sizes": [],
-      "tag": "Einheitsgröße",
+      "tag": "Kleidung",
       "pos": "center 35%"
     },
     {
@@ -81,7 +81,7 @@
       "img": "/assets/merch/llaveros.jpg",
       "desc": "Emailliertes Metall, in Weiß und Limette.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Accessoire",
       "pos": "center"
     },
     {
@@ -92,7 +92,7 @@
       "img": "/assets/merch/pines.jpg",
       "desc": "Die Symbole von Sunqu, für deinen Rucksack oder deine Jacke.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Accessoire",
       "pos": "center"
     },
     {

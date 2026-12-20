@@ -260,27 +260,33 @@
   "ruta": [
     {
       "name": "Lima",
-      "alt": "0 m",
+      "alt": "154 m",
       "lon": -77.03,
       "lat": -12.05
     },
     {
-      "name": "Valle Sacra",
-      "alt": "2.800 m",
-      "lon": -72.12,
-      "lat": -13.3
+      "name": "Huacachina",
+      "alt": "406 m",
+      "lon": -75.765,
+      "lat": -14.087
     },
     {
-      "name": "Moray",
-      "alt": "3.500 m",
-      "lon": -72.195,
-      "lat": -13.33
+      "name": "Arequipa",
+      "alt": "2.335 m",
+      "lon": -71.537,
+      "lat": -16.409
     },
     {
-      "name": "Machu Picchu",
-      "alt": "2.430 m",
-      "lon": -72.545,
-      "lat": -13.163
+      "name": "Colca",
+      "alt": "3.635 m",
+      "lon": -71.6,
+      "lat": -15.64
+    },
+    {
+      "name": "Lago Titicaca",
+      "alt": "3.827 m",
+      "lon": -70.02,
+      "lat": -15.84
     },
     {
       "name": "Cusco",
@@ -289,16 +295,16 @@
       "lat": -13.53
     },
     {
-      "name": "Arequipa",
-      "alt": "2.335 m",
-      "lon": -71.54,
-      "lat": -16.41
+      "name": "Machu Picchu",
+      "alt": "2.430 m",
+      "lon": -72.545,
+      "lat": -13.163
     },
     {
-      "name": "Colca",
-      "alt": "3.600 m",
-      "lon": -71.88,
-      "lat": -15.63
+      "name": "Tambopata",
+      "alt": "200 m",
+      "lon": -69.35,
+      "lat": -12.83
     }
   ],
   "fases": [

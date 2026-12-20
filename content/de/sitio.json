@@ -104,10 +104,6 @@
       "label": "Tageserlebnisse"
     },
     {
-      "slug": "escapada",
-      "label": "Kurzreisen · 3–4 Tage"
-    },
-    {
       "slug": "journey",
       "label": "Journeys · 9–14 Tage"
     }

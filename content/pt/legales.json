@@ -7,7 +7,7 @@
         "h": "Términos y condiciones generales de contratación: Sunqu Journeys",
         "blocks": [
           {
-            "p": "Sunqu Journeys Perú S.A.C. («Sunqu») diseña y opera journeys, escapadas y experiencias en el Perú, y vende productos de la Tienda Sunqu. Estos términos regulan el uso de este sitio web y la contratación de cualquiera de esos servicios o productos."
+            "p": "Sunqu Journeys Perú S.A.C. («Sunqu») diseña y opera journeys y experiencias en el Perú, y vende productos de la Tienda Sunqu. Estos términos regulan el uso de este sitio web y la contratación de cualquiera de esos servicios o productos."
           },
           {
             "p": "Al confirmar una reserva o una compra, aceptas estos términos junto con nuestra política de protección de datos personales. Si viajas en grupo, quien reserva acepta estos términos en nombre de todos los viajeros incluidos en la reserva."
@@ -25,7 +25,7 @@
             "ul": [
               {
                 "b": "Precios publicados.",
-                "t": "Los precios «desde» de este sitio son referenciales, por persona, hasta la confirmación escrita."
+                "t": "Cada journey y experiencia se cotiza según tus fechas y el número de viajeros. Cualquier precio que veas en este sitio o en una cotización es referencial, por persona, hasta la confirmación escrita."
               },
               {
                 "b": "Datos de los viajeros.",
@@ -74,6 +74,10 @@
               {
                 "b": "Cancelación con 20 días o menos, o no presentación.",
                 "t": "El importe no es reembolsable; te ayudamos a reprogramar según la disponibilidad de guías locales y proveedores."
+              },
+              {
+                "b": "Experiencias de un día.",
+                "t": "Puedes cancelarlas sin coste hasta 24 horas antes de la hora de inicio; después, o si no te presentas, no son reembolsables."
               },
               {
                 "b": "Proveedores con políticas propias.",

@@ -1,7 +1,7 @@
 # Sunqu Journeys — web
 
 **Producción:** https://sunqujourneys.com. Corre en Hostinger con la capa PHP `server/` y WordPress headless en `cms.sunqujourneys.com`.
-**Publicación actual (estática):** https://sunqujourneys.com sirve la rama `master` desde GitHub Pages (dominio en `CNAME`; DNS en Hostinger: registros A de GitHub Pages en `@` y CNAME `www` → `ferdango.github.io`). Las páginas ya no llevan `noindex`. En este modo no corren `server/` ni `.htaccess`: las URLs limpias (`/es/…`, `/journeys/alma`) y los formularios esperan a la migración a Hostinger (`docs/DEPLOYMENT.md`); `https://ferdango.github.io/sunqu_onepage/` redirige al dominio.
+**Publicación actual (estática):** https://sunqujourneys.com sirve la rama `master` desde GitHub Pages (dominio en `CNAME`; DNS en Namecheap (BasicDNS): cuatro registros A de GitHub Pages en `@` y CNAME `www` → `ferdango.github.io`). Las páginas ya no llevan `noindex`. En este modo no corren `server/` ni `.htaccess`: las URLs limpias (`/es/…`, `/journeys/alma`) y los formularios esperan a la migración a Hostinger (`docs/DEPLOYMENT.md`); `https://ferdango.github.io/sunqu_onepage/` redirige al dominio.
 
 **Idiomas en la web estática:** el español está en la raíz y el inglés, portugués, francés, alemán, italiano y ruso en `/en/`, `/pt/`, `/fr/`, `/de/`, `/it/` y `/ru/`, generados por `tools/idiomas-estaticos.py` a partir de las páginas en español y de `i18n/<idioma>.json` ({texto en español: traducción}). El mismo script traduce `content/*.json` → `content/<idioma>/*.json` (los términos legales y las reseñas quedan en español), pone la descripción y los `hreflang` en cada página y escribe `sitemap.xml` y `robots.txt`. **Después de cambiar un texto en español:** `python3 tools/idiomas-estaticos.py --fuente` (lista de textos en `i18n/_fuente.json`), agrega la traducción de lo nuevo en cada `i18n/<idioma>.json` y vuelve a correr `python3 tools/idiomas-estaticos.py`: avisa cuántos textos faltan por idioma, y lo que falta se ve en español. No edites `/en/…` ni `content/en/…` a mano.
 
@@ -41,7 +41,7 @@ El menú del header (escritorio y móvil) es el mismo en todas las páginas: Des
 ## Overview
 Landing one-page inmersiva para **Sunqu Journeys**, agencia de viajes premium al Perú ("Viaja al corazón del Perú"). Presenta la marca, el Círculo Dorado (Why/How/What), los 6 principios, los journeys, anfitriones, la ruta en mapa, el acompañamiento antes/durante/después, blog, Instagram y un formulario de contacto. Idiomas: cada uno con sus URLs (`/es/…`, `/en/…`; también portugués, francés, alemán, italiano y ruso cuando se activan en WordPress › Sunqu › Idiomas y se traducen con Loco Translate). La raíz elige el idioma de quien entra: su elección anterior, el idioma de su navegador, su país (respaldo por IP) o el inglés (`docs/WORDPRESS.md › 8.7`).
 
-Repo destino: `ferdango/sunqu_onepage` (rama `master`, actualmente vacío).
+Repo: `ferdango/sunqu_onepage` (rama `master`, publicada en GitHub Pages).
 
 ## Código de las páginas
 Las páginas usan un runtime propio (`support.js`):
@@ -51,7 +51,7 @@ Las páginas usan un runtime propio (`support.js`):
 Para producción **se mantuvo este frontend** y se le agregó una capa PHP delante, en lugar de reescribirlo (Next.js/Astro): conserva el diseño y todas las interacciones, y corre en cualquier plan de Hostinger. El porqué está en [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). El mapa usa módulos de d3 (`vendor/`) y un contorno de Perú y sus vecinos (`assets/geo/`), que se cargan cuando el mapa se acerca a la pantalla.
 
 ## Fidelity
-**High-fidelity.** Colores, tipografía, espaciado, copy e interacciones son finales. Recrear pixel-perfect. Las fotos son de Unsplash (placeholder de calidad) — reemplazar por fotografía propia cuando exista.
+**High-fidelity.** Colores, tipografía, espaciado, copy e interacciones son finales. Recrear pixel-perfect. Las fotos de paquetes y experiencias vienen de las fichas de Lima Experience y están alojadas en la web; el resto son de Unsplash (placeholder de calidad), para reemplazar por fotografía propia cuando exista.
 
 ## Design Tokens
 **Colores (manual de marca)**
@@ -86,15 +86,14 @@ Para producción **se mantuvo este frontend** y se le agregó una capa PHP delan
 7. **Principios — "Curamos, no acumulamos"** (520vh, sticky) — 6 tarjetas apiladas estilo riseatseven: entran desde abajo (115vh) rotando y se posan con rotaciones [-5, 4, -2, 3]°; colores negro, lima, amarillo, naranja, ocre, verde bosque. Detrás, 6 stickers grandes (patrones del manual) con borde blanco y sombra.
 8. **Formas de viajar** — lista grande (Journeys/Private/Collective/Marketplace); hover cambia la imagen cuadrada de la izquierda (fade + scale 1.08→1), desplaza el título 16px y rellena el botón circular.
 9. **Foto expandible** (oscuro, 260vh) — imagen que pasa de `clip-path: inset(22% 30% round 28px)` a `inset(0)`; al final aparece "Primero la piedra. Después, la gente."
-10. **01 Descubre** (oscuro, scroll horizontal) — sección pinneada; la pista de tarjetas se traslada en X según scroll; altura de sección = ancho de pista − viewport + 100vh. Filtros pill (Todo / La historia / El sabor / La gente) y barra de progreso amarilla.
-11. **02 Conecta** (claro) — 3 anfitriones con retrato, y bloque "Ficha de reciprocidad (Ayni)".
-12. **03 Vive** (oscuro) — 4 condiciones del Momento Sunqu + gráfico SVG de curva de altitud (umbral soroche 3.400 m).
-13. **Ruta** (oscuro, 280vh sticky) — mapa real del Perú (world-atlas 50m, id 604) + vecinos (218,170,076,068,152); ruta Lima → Valle Sagrado → Moray → Machu Picchu → Cusco → Arequipa → Colca dibujada con `stroke-dashoffset` según scroll; lista lateral resalta paradas alcanzadas.
-14. **04 Recuerda** (claro) — stack cards Antes/Durante/Después (mismo patrón que principios), palabras en quechua (Sunqu, Añay, Ayni), Marketplace y Playlist.
-15. **Blog "Diario Sunqu"** — 3 artículos: imagen 4:3 radio 20px (zoom en hover), tag categoría pill, fecha, título, extracto, "Leer artículo →".
-16. **Instagram** — grilla de 6 posts cuadrados radio 18px, overlay oscuro + ícono IG en hover, CTA "Síguenos".
-17. **Contacto** — 3 pasos + formulario (nombre, email, mes, radio "qué quieres sentir", mensaje). Submit → estado de éxito "Añay. Gracias."
-18. **Footer** `#2b271b` — cierre "Viaja al corazón del Perú." + CTA lima; contacto (email, teléfono, oficina); fila logo / links (Inicio, Sobre Sunqu, Descubre, Recuerda, Diario Sunqu, FAQ, Legales) / redes circulares 48px (YouTube, Instagram, Facebook, TikTok; hover lima); copyright + "Libro de reclamaciones". Desde 1280px, bajo los contactos, aparece el arte `.sj-foot-art` (SVG inline "del mar a la montaña": sol sobre el Pacífico, cordillera con nevados, andenes, cóndores y una ruta punteada que sube hasta el isotipo); se anima al entrar en pantalla (script `data-foot-art`) y respeta `prefers-reduced-motion`. Es igual en todas las páginas.
+10. **01 Descubre** (oscuro, scroll horizontal) — sección pinneada; la pista de tarjetas se traslada en X según scroll; altura de sección = ancho de pista − viewport + 100vh. Filtros pill (Todo / La historia / La comida / La gente) y barra de progreso amarilla.
+11. **02 Conecta** (claro) — 3 guías locales de Sunqu Collective con retrato, y bloque "Ficha de reciprocidad (Ayni)".
+12. **Ruta** (oscuro, 280vh sticky) — mapa real del Perú (world-atlas 50m, id 604) + vecinos (218,170,076,068,152); ruta del journey insignia (El Perú completo) Lima → Huacachina → Arequipa → Colca → Lago Titicaca → Cusco → Machu Picchu → Tambopata, desde `content/inicio.json › ruta`, dibujada con `stroke-dashoffset` según scroll; lista lateral resalta paradas alcanzadas.
+13. **03 Recuerda** (claro) — stack cards Antes/Durante/Después (mismo patrón que principios), palabras en quechua (Sunqu, Añay, Ayni), Marketplace y Playlist.
+14. **Blog "Diario Sunqu"** — 3 artículos: imagen 4:3 radio 20px (zoom en hover), tag categoría pill, fecha, título, extracto, "Leer artículo →".
+15. **Instagram** — grilla de 6 posts cuadrados radio 18px, overlay oscuro + ícono IG en hover, CTA "Síguenos".
+16. **Contacto** — 3 pasos + formulario (nombre, email, mes, radio "qué quieres sentir", mensaje). Submit → estado de éxito "Añay. Gracias."
+17. **Footer** `#2b271b` — cierre "Viaja al corazón del Perú." + CTA lima; contacto (email, teléfono, oficina); fila logo / links (Inicio, Sobre Sunqu, Viajes, MICE, Reseñas y tienda, Diario Sunqu, Contacto, Legales) / redes circulares 48px (YouTube, Instagram, Facebook, TikTok; hover lima); copyright + "Libro de reclamaciones". Desde 1280px, bajo los contactos, aparece el arte `.sj-foot-art` (SVG inline "del mar a la montaña": sol sobre el Pacífico, cordillera con nevados, andenes, cóndores y una ruta punteada que sube hasta el isotipo); se anima al entrar en pantalla (script `data-foot-art`) y respeta `prefers-reduced-motion`. Es igual en todas las páginas.
 
 ## Interactions & Behavior
 - **Fondo de página**: cada sección tiene `data-bg="light|dark"`; la que cruza el centro del viewport define el fondo (`#e9eef1`/`#1c1c1c`, transición .9s) y los colores del header.

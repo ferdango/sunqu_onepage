@@ -43,7 +43,7 @@
       "img": "/assets/merch/gorra.jpg",
       "desc": "Cinza, com o símbolo da Sunqu bordado na frente.",
       "sizes": [],
-      "tag": "Tamanho único",
+      "tag": "Roupas",
       "pos": "center 35%"
     },
     {
@@ -81,7 +81,7 @@
       "img": "/assets/merch/llaveros.jpg",
       "desc": "Metal esmaltado, em branco e verde-limão.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Acessório",
       "pos": "center"
     },
     {
@@ -92,7 +92,7 @@
       "img": "/assets/merch/pines.jpg",
       "desc": "Os símbolos da Sunqu, para sua mochila ou sua jaqueta.",
       "sizes": [],
-      "tag": "Souvenir",
+      "tag": "Acessório",
       "pos": "center"
     },
     {

@@ -43,7 +43,7 @@
       "img": "/assets/merch/gorra.jpg",
       "desc": "Серая, с вышитым символом Sunqu спереди.",
       "sizes": [],
-      "tag": "Один размер",
+      "tag": "Одежда",
       "pos": "center 35%"
     },
     {
@@ -81,7 +81,7 @@
       "img": "/assets/merch/llaveros.jpg",
       "desc": "Эмалированный металл, белый и лаймовый.",
       "sizes": [],
-      "tag": "Сувенир",
+      "tag": "Аксессуар",
       "pos": "center"
     },
     {
@@ -92,7 +92,7 @@
       "img": "/assets/merch/pines.jpg",
       "desc": "Символы Sunqu — для рюкзака или куртки.",
       "sizes": [],
-      "tag": "Сувенир",
+      "tag": "Аксессуар",
       "pos": "center"
     },
     {

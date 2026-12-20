@@ -261,7 +261,7 @@
 										</div>
 										<div style="grid-area:1/1;opacity:{{ gc.o2 }};transform:translateY({{ gc.y2 }}px);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.1,1);pointer-events:none">
 											<h2 style="letter-spacing:-.025em;font-size:clamp(30px,3.8vw,60px);line-height:1.06;margin:0 0 18px;text-wrap:balance">Journeys, Private et Collective.</h2>
-											<p style="font-size:17px;line-height:1.6;max-width:44ch;color:#424244;margin:0">Des journeys de 9 à 14 jours, des voyages privés sur mesure et un réseau de guides locaux, de chefs, d'artisans et de communautés péruviennes. Bientôt, aussi une boutique et une application.</p>
+											<p style="font-size:17px;line-height:1.6;max-width:44ch;color:#424244;margin:0">Des Journeys de 9 à 14 jours, des voyages privés sur mesure, un réseau de guides locaux, de chefs, d’artisans et de communautés péruviennes, et notre boutique. Bientôt, une application aussi.</p>
 										</div>
 									</div>
 								</div>
@@ -428,14 +428,14 @@
 					<!-- Sección #ruta · Ruta -->
 					<section id="ruta" data-map="" data-bg="dark" data-screen-label="Ruta" style="height:300vh;position:relative;color:#e9eef1">
 						<div class="sj-sticky sj-route" style="position:sticky;top:0;height:100vh;overflow:hidden">
-							<svg ref="{{ mapRef }}" class="sj-map" role="img" aria-label="Carte du Pérou avec l&#x27;itinéraire Sunqu, de Lima au Colca"></svg>
+							<svg ref="{{ mapRef }}" class="sj-map" role="img" aria-label="Carte du Pérou avec l’itinéraire du Pérou complet, de Lima à Tambopata"></svg>
 							<div class="sj-route-shade" aria-hidden="true"></div>
 							<div class="sj-route-in">
 								<div class="sj-route-text">
-									<span class="sj-eyebrow" style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#83b300">L'itinéraire · de la côte aux Andes</span>
-									<h2 class="sj-route-t">De la mer à la montagne, sans se presser.</h2>
+									<span class="sj-eyebrow" style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#83b300">L’itinéraire · de la côte à la forêt amazonienne</span>
+									<h2 class="sj-route-t">De la mer à la forêt, sans se presser.</h2>
 									<ol class="sj-stops">
-										<sc-for list="{{ stops }}" as="st" hint-placeholder-count="7">
+										<sc-for list="{{ stops }}" as="st" hint-placeholder-count="8">
 											<li class="sj-stop {{ st.cls }}">
 												<span class="sj-stop-n">{{ st.n }}</span>
 												<span class="sj-stop-name">{{ st.name }}</span>
@@ -448,7 +448,7 @@
 									<img src="/assets/diamond-lime.png" alt="" class="sj-route-now-iso">
 									<div><span class="sj-route-now-n">{{ stopNow.n }} · {{ stopNow.alt }}</span><span class="sj-route-now-name">{{ stopNow.name }}</span></div>
 									<div class="sj-route-dots" aria-hidden="true">
-										<sc-for list="{{ stops }}" as="st" hint-placeholder-count="7"><i class="{{ st.cls }}"></i></sc-for>
+										<sc-for list="{{ stops }}" as="st" hint-placeholder-count="8"><i class="{{ st.cls }}"></i></sc-for>
 									</div>
 								</div>
 							</div>
@@ -457,7 +457,7 @@
 
 					<!-- Sección #recuerda · 04 Recuerda -->
 					<section id="recuerda" data-bg="light" data-screen-label="04 Recuerda" style="padding:clamp(80px,10vw,140px) clamp(20px,4vw,56px);max-width:1440px;margin:0 auto">
-						<div class="sj-eyebrow" style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#676140;margin-bottom:24px" data-reveal="">04 — Se souvenir</div>
+						<div class="sj-eyebrow" style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#676140;margin-bottom:24px" data-reveal="">03 — Se souvenir</div>
 						<h2 data-reveal="" style="letter-spacing:-.02em;font-size:clamp(33px,4.4vw,71px);line-height:1.04;margin:0 0 clamp(30px,3.7vw,53px);max-width:15ch">Le voyage commence avant le vol et continue après.</h2>
 						<div data-stack="" class="sj-stack-bleed" style="height:300vh;position:relative;margin-top:clamp(24px,3vw,40px)">
 							<div class="sj-sticky" style="position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden">
@@ -781,7 +781,7 @@
 								<a href="mice.html" style="color:#e9eef1;text-decoration:none;font-size:16px" style-hover="color:#83b300">MICE</a>
 								<a href="recuerda.html" style="color:#e9eef1;text-decoration:none;font-size:16px" style-hover="color:#83b300">Avis et boutique</a>
 								<a href="blog.html" style="color:#e9eef1;text-decoration:none;font-size:16px" style-hover="color:#83b300">Journal Sunqu</a>
-								<a href="#contacto" style="color:#e9eef1;text-decoration:none;font-size:16px" style-hover="color:#83b300">FAQ</a>
+								<a href="#contacto" style="color:#e9eef1;text-decoration:none;font-size:16px" style-hover="color:#83b300">Contact</a>
 								<a href="terminos.html" style="color:#e9eef1;text-decoration:none;font-size:16px" style-hover="color:#83b300">Mentions légales</a>
 							</nav>
 							<div style="display:flex;gap:10px">
@@ -892,11 +892,14 @@ class Component extends DCLogic {
     const pb = path.bounds(peru);
     this.mapBox = {
       peru: { cx: (pb[0][0] + pb[1][0]) / 2, cy: (pb[0][1] + pb[1][1]) / 2, w: (pb[1][0] - pb[0][0]) * 1.06, h: (pb[1][1] - pb[0][1]) * 1.06 },
-      route: box(pts, 1.35, 60), cluster: box(pts.slice(1, 5), 2.6, 46), south: box(pts.slice(4), 1.7, 80),
+      route: box(pts, 1.35, 60),
     };
     // ancho de cámara al llegar a cada parada: Lima (tramo largo), Cusco y alrededores (cerca), sur (medio)
-    const Z = this.mapBox; this.stopZoom = [Z.route.w, Z.cluster.w, Z.cluster.w, Z.cluster.w, Z.cluster.w, Z.south.w, Z.south.w];
-    this.labelOff = [[14, 5, 'start'], [14, -9, 'start'], [14, 19, 'start'], [-14, 5, 'end'], [14, 6, 'start'], [14, 5, 'start'], [-14, 5, 'end']];
+    // el zoom de cada parada depende de lo lejos que están sus vecinas; las etiquetas van a la derecha salvo las de LABEL_END
+    const Z = this.mapBox, dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+    this.stopZoom = pts.map((q, i) => Math.min(Z.route.w, Math.max(46, 2.4 * Math.max(i ? dist(q, pts[i - 1]) : 0, i < pts.length - 1 ? dist(q, pts[i + 1]) : 0))));
+    const LABEL_END = ['Lima', 'Colca', 'Machu Picchu'];
+    this.labelOff = this.STOPS.map((s) => (LABEL_END.includes(s[0]) ? [-14, 5, 'end'] : [14, 5, 'start']));
     this.cam = null;
   }
   mapFrame(ms, vh) {
@@ -935,7 +938,7 @@ class Component extends DCLogic {
     route.setAttribute('stroke-width', (3 * k).toFixed(3));
     const guide = svg.querySelector('[data-guide]'); guide.setAttribute('stroke-width', (1.6 * k).toFixed(3)); guide.setAttribute('stroke-dasharray', `${(1 * k).toFixed(3)} ${(7 * k).toFixed(3)}`);
     const vx = c.cx - ax * k, vy = c.cy - ay * k, boxes = [];
-    const order = [idx, ...[0, 4, 3, 5, 6, 1, 2].filter(i => i !== idx)];
+    const order = [idx, ...this.STOPS.map((s, i) => i).filter(i => i !== idx)];
     const showLabel = {};
     order.forEach((i) => {
       const g = svg.querySelector(`[data-stop="${i}"]`), d = g.querySelector('[data-dot]'), o = this.labelOff[i];
